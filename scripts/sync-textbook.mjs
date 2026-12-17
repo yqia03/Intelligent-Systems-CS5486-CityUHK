@@ -1,4 +1,6 @@
 import { root, json, sha, fs, path } from './lib.mjs';
+import { portableLayout } from './portable-layout.mjs';
+import { stableReferenceLinks } from './references.mjs';
 
 // The source is the course textbook beside the repository. The index is the
 // inventory and integrity record; source documents are mapped to already-catalogued copies.
@@ -70,7 +72,9 @@ for (const name of await fs.readdir(path.join(source, 'assets'))) {
 for (const page of index.pages) {
   const bytes = await input(page.path);
   if (sha(bytes) !== page.sha256) throw new Error(`Page hash mismatch: ${page.path}`);
-  const portable = transform(bytes.toString('utf8'), page.path, `textbook/${page.path}`, true);
+  let portable = transform(bytes.toString('utf8'), page.path, `textbook/${page.path}`, true);
+  if (page.path.startsWith('chapters/')) portable = portableLayout(portable);
+  if (page.path === 'references.html') portable = stableReferenceLinks(portable);
   await fs.writeFile(path.join(root, 'textbook', page.path), portable);
   page.sha256 = sha(portable);
   const match = /^chapters\/week(\d\d)\.html$/.exec(page.path);

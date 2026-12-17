@@ -46,3 +46,9 @@ Assignment 栏目分别介绍三次作业的任务要求。Assignment 1、2 附�
 - .github/workflows/：验证和 Pages 部署。
 
 网站代码使用 MIT License。教材正文、课程图片、第三方图文和原教材样式不适用该许可证；来源与许可边界见 THIRD_PARTY_NOTICES.md
+
+## 学习平台与维护
+
+[课程总览](https://yqia03.github.io/CityUHK-MScAI-Coursework/zh.html) · [共享模板仓库](https://github.com/yqia03/CityUHK-MScAI-Coursework)
+
+原 Node 构建会用 Python 3 生成页面外层。修改课程原文后仍须运行 `npm run build`、`npm run check` 和 `npm run test:browser`。便携教材继续使用自己的离线目录。公共模板与课程元数据的同步方法见总览仓库的 `platform/README.md`。

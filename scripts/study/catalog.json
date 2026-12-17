@@ -1,0 +1,742 @@
+{
+  "owner": "yqia03",
+  "hub": "CityUHK-MScAI-Coursework",
+  "courses": {
+    "cs5486": {
+      "adapter": "node",
+      "story": true,
+      "zh": "智能系统",
+      "en": "Intelligent Systems",
+      "short": "智能系统",
+      "shortEn": "Systems",
+      "intro": "从一个阈值神经元出发，追踪模型如何学习和分类，再用能量、模糊规则与群体搜索解决问题。",
+      "kind": "个人实验 · MATLAB",
+      "kindEn": "Regression experiment",
+      "feature": "两种回归模型，如何公平比较？",
+      "featureEn": "SVR and LS-SVM on the same samples",
+      "target": "assignments/assignment-2/#results",
+      "materials": "sources/",
+      "refs": "sources/",
+      "unit": "周",
+      "slug": "Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486",
+      "zhTopics": "核回归、支持向量机、交叉验证",
+      "zhCaption": "用 MATLAB 在同一组 100 个样本上比较两种模型。五折交叉验证中，ε-SVR 和 LS-SVM 的均方误差分别为 0.037405 和 0.037464。",
+      "enTopics": "Kernel regression, support vector machines, cross-validation",
+      "enCaption": "A MATLAB experiment compared two regressors on the same 100 samples. Five-fold mean squared error was 0.037405 for ε-SVR and 0.037464 for LS-SVM.",
+      "lessons": [
+        {
+          "no": "01",
+          "url": "weeks/01/",
+          "title": "智能系统导论与神经网络的统一框架",
+          "en": "Introduction to Intelligent Systems",
+          "summary": "输入、参数、输出、评价与学习分别在做什么？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "02",
+          "url": "weeks/02/",
+          "title": "M-P 神经元、阈值逻辑与感知机",
+          "en": "M-P Neuron and Perceptron",
+          "summary": "一个阈值神经元怎样实现逻辑、纠正错分，为什么做不了 XOR？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "03",
+          "url": "weeks/03/",
+          "title": "ADALINE、多层感知机与反向传播",
+          "en": "ADALINE and Backpropagation",
+          "summary": "为什么要在连续输出上训练，隐藏层的误差又怎样传回？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "04",
+          "url": "weeks/04/",
+          "title": "RBF、显式特征映射与硬间隔 SVM",
+          "en": "RBF Networks and Hard-margin SVM",
+          "summary": "局部响应怎样产生非线性表示，最大间隔为什么要约束尺度？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "05",
+          "url": "weeks/05/",
+          "title": "软间隔、核 SVM、SVR 与 LS-SVM",
+          "en": "Support Vector Machines and Regression",
+          "summary": "允许误差、改用核及平方损失后，问题与求解方式怎样变化？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "06",
+          "url": "weeks/06/",
+          "title": "竞争学习、ART 与自组织映射",
+          "en": "Competitive Learning and Self-Organization",
+          "summary": "没有目标标签时，神经元怎样竞争、形成类别并组织邻域？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "07",
+          "url": "weeks/07/",
+          "title": "离散 Hopfield 网络、联想记忆与 BAM",
+          "en": "Discrete Hopfield Networks and BAM",
+          "summary": "残缺图案怎样通过状态更新恢复，什么时候能保证能量下降？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "08",
+          "url": "weeks/08/",
+          "title": "连续 Hopfield 网络与 TSP 能量建模",
+          "en": "Continuous Hopfield Networks and TSP",
+          "summary": "怎样把约束写成能量，为什么低能量不自动等于合法最优解？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "09",
+          "url": "weeks/09/",
+          "title": "模拟退火、随机网络与 ESN",
+          "en": "Simulated annealing, Boltzmann machine and ESN",
+          "summary": "为什么有时接受更差的移动，随机网络与 reservoir 各解决什么问题？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "10",
+          "url": "weeks/10/",
+          "title": "模糊集合、模糊推理与 Type-2 系统",
+          "en": "Fuzzy sets and fuzzy inference",
+          "summary": "“有多热”怎样成为可计算的隶属度，规则怎样产生一个输出？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "11",
+          "url": "weeks/11/",
+          "title": "进化计算、遗传算法与编码设计",
+          "en": "Evolutionary computation and genetic algorithms",
+          "summary": "编码、选择、交叉与变异怎样共同改变候选解群体？",
+          "material": "sources/#course-archive"
+        },
+        {
+          "no": "12",
+          "url": "weeks/12/",
+          "title": "群体智能、粒子群优化与全课程整合",
+          "en": "Particle swarm optimization and integration",
+          "summary": "粒子怎样利用惯性与两种最好位置；怎样选择和组合全课方法？",
+          "material": "sources/#course-archive"
+        }
+      ],
+      "original": "@/blob/main/assignments/assignment-2/solution/assignment-2-report.md",
+      "work": "assignments/",
+      "review": "#final-cheatsheet",
+      "groups": {
+        "work": [
+          [
+            "作业与个人解答",
+            "assignments/",
+            "3 份题目，前两份含公开实现"
+          ],
+          [
+            "神经网络与 XOR",
+            "assignments/assignment-1/",
+            "Assignment 1"
+          ],
+          [
+            "两种支持向量回归",
+            "assignments/assignment-2/",
+            "MATLAB · 报告与数据"
+          ],
+          [
+            "第三份作业题面",
+            "assignments/assignment-3/",
+            "仅公开题目"
+          ]
+        ],
+        "materials": [
+          [
+            "课程材料归档",
+            "sources/#course-archive",
+            "课件、教程与论文"
+          ],
+          [
+            "便携版教材",
+            "textbook/",
+            "离线阅读 · 12 周"
+          ],
+          [
+            "关于与许可",
+            "about/",
+            "资料范围与授权"
+          ]
+        ],
+        "review": [
+          [
+            "期中复习 · 至 MAXNET",
+            "midterm/",
+            "展开算例与自测"
+          ],
+          [
+            "期末速查表 · 综合版",
+            "materials/final/CS5486_Final_Integrated_Cheatsheet_A4.pdf",
+            "A4 PDF"
+          ],
+          [
+            "三类模型专题版",
+            "materials/final/CS5486_Final_Three_Model_Groups_Cheatsheet_A4.pdf",
+            "A4 PDF"
+          ],
+          [
+            "LaTeX 源码包",
+            "materials/final/CS5486_Cheatsheet_Color_Minimal_Margins_LaTeX.zip",
+            "ZIP"
+          ]
+        ]
+      },
+      "samples": [
+        [
+          -3.04098,
+          -0.100442,
+          3
+        ],
+        [
+          4.31098,
+          -0.920513,
+          1
+        ],
+        [
+          -7.26094,
+          -0.829243,
+          4
+        ],
+        [
+          -6.35539,
+          -0.072144,
+          5
+        ],
+        [
+          -0.76641,
+          -0.693556,
+          2
+        ],
+        [
+          6.47618,
+          0.191801,
+          3
+        ],
+        [
+          4.32868,
+          -0.927283,
+          3
+        ],
+        [
+          -0.23732,
+          -0.235097,
+          2
+        ],
+        [
+          4.65528,
+          -0.998369,
+          3
+        ],
+        [
+          -0.06599,
+          -0.065939,
+          1
+        ],
+        [
+          6.33454,
+          0.051337,
+          3
+        ],
+        [
+          -0.24927,
+          -0.246695,
+          2
+        ],
+        [
+          4.04001,
+          -0.782343,
+          4
+        ],
+        [
+          9.57366,
+          -0.148328,
+          1
+        ],
+        [
+          -8.43101,
+          -0.838088,
+          1
+        ],
+        [
+          3.6672,
+          -0.501735,
+          4
+        ],
+        [
+          -0.42457,
+          -0.41193,
+          4
+        ],
+        [
+          -1.90245,
+          -0.945507,
+          1
+        ],
+        [
+          5.7883,
+          -0.474929,
+          5
+        ],
+        [
+          -5.42575,
+          0.756165,
+          4
+        ],
+        [
+          6.65074,
+          0.359333,
+          4
+        ],
+        [
+          -5.39784,
+          0.774136,
+          1
+        ],
+        [
+          -5.15087,
+          0.905398,
+          2
+        ],
+        [
+          -5.31368,
+          0.824604,
+          4
+        ],
+        [
+          -0.3948,
+          -0.384625,
+          2
+        ],
+        [
+          1.50441,
+          0.997797,
+          4
+        ],
+        [
+          -8.23506,
+          -0.928264,
+          2
+        ],
+        [
+          -2.64897,
+          -0.472939,
+          4
+        ],
+        [
+          -2.34239,
+          -0.716804,
+          4
+        ],
+        [
+          -6.42504,
+          -0.141384,
+          5
+        ],
+        [
+          -3.38544,
+          0.241442,
+          3
+        ],
+        [
+          1.20745,
+          0.934714,
+          2
+        ],
+        [
+          -0.5832,
+          -0.550695,
+          1
+        ],
+        [
+          4.04784,
+          -0.787195,
+          3
+        ],
+        [
+          -0.38538,
+          -0.375911,
+          2
+        ],
+        [
+          8.08385,
+          0.973697,
+          4
+        ],
+        [
+          -5.66056,
+          0.583171,
+          3
+        ],
+        [
+          3.82588,
+          -0.632123,
+          2
+        ],
+        [
+          -2.78296,
+          -0.350997,
+          4
+        ],
+        [
+          6.84501,
+          0.532734,
+          2
+        ],
+        [
+          -4.6247,
+          0.996157,
+          5
+        ],
+        [
+          6.00138,
+          -0.278086,
+          3
+        ],
+        [
+          -3.89342,
+          0.682973,
+          2
+        ],
+        [
+          -4.17884,
+          0.861009,
+          3
+        ],
+        [
+          0.4466,
+          0.431901,
+          3
+        ],
+        [
+          0.21363,
+          0.212007,
+          5
+        ],
+        [
+          -1.59747,
+          -0.999644,
+          5
+        ],
+        [
+          4.7784,
+          -0.997822,
+          4
+        ],
+        [
+          1.02027,
+          0.852251,
+          5
+        ],
+        [
+          0.45938,
+          0.443389,
+          2
+        ],
+        [
+          -1.9425,
+          -0.931709,
+          3
+        ],
+        [
+          3.70193,
+          -0.531474,
+          2
+        ],
+        [
+          -1.31931,
+          -0.968543,
+          4
+        ],
+        [
+          4.79394,
+          -0.996677,
+          2
+        ],
+        [
+          -1.79931,
+          -0.974005,
+          1
+        ],
+        [
+          3.68811,
+          -0.519712,
+          5
+        ],
+        [
+          -0.54817,
+          -0.521122,
+          1
+        ],
+        [
+          -4.17674,
+          0.85994,
+          1
+        ],
+        [
+          -6.24854,
+          0.034641,
+          5
+        ],
+        [
+          -3.1042,
+          -0.037386,
+          2
+        ],
+        [
+          -4.6873,
+          0.999685,
+          1
+        ],
+        [
+          6.37608,
+          0.092762,
+          1
+        ],
+        [
+          -5.49997,
+          0.705564,
+          2
+        ],
+        [
+          5.73995,
+          -0.51691,
+          5
+        ],
+        [
+          -5.40755,
+          0.767949,
+          1
+        ],
+        [
+          4.95815,
+          -0.969953,
+          4
+        ],
+        [
+          -7.83053,
+          -0.999725,
+          5
+        ],
+        [
+          4.13375,
+          -0.837208,
+          3
+        ],
+        [
+          0.0372,
+          0.037192,
+          1
+        ],
+        [
+          0.41013,
+          0.39873,
+          3
+        ],
+        [
+          -0.19067,
+          -0.189515,
+          4
+        ],
+        [
+          4.19179,
+          -0.867523,
+          5
+        ],
+        [
+          -2.90483,
+          -0.234554,
+          4
+        ],
+        [
+          0.21261,
+          0.211012,
+          1
+        ],
+        [
+          -5.01677,
+          0.954033,
+          1
+        ],
+        [
+          2.53083,
+          0.573496,
+          5
+        ],
+        [
+          -2.76883,
+          -0.364188,
+          3
+        ],
+        [
+          -4.63702,
+          0.997161,
+          2
+        ],
+        [
+          -4.87949,
+          0.986071,
+          5
+        ],
+        [
+          -5.88564,
+          0.387159,
+          2
+        ],
+        [
+          2.68634,
+          0.439693,
+          5
+        ],
+        [
+          1.86161,
+          0.95801,
+          5
+        ],
+        [
+          5.14698,
+          -0.907041,
+          4
+        ],
+        [
+          -2.447,
+          -0.640073,
+          4
+        ],
+        [
+          -3.92245,
+          0.703886,
+          3
+        ],
+        [
+          -5.12078,
+          0.917762,
+          3
+        ],
+        [
+          4.56805,
+          -0.989601,
+          1
+        ],
+        [
+          6.98079,
+          0.642381,
+          2
+        ],
+        [
+          -0.24477,
+          -0.242334,
+          3
+        ],
+        [
+          4.07084,
+          -0.801168,
+          5
+        ],
+        [
+          -8.48535,
+          -0.80722,
+          1
+        ],
+        [
+          -7.65799,
+          -0.980856,
+          3
+        ],
+        [
+          -5.39607,
+          0.77525,
+          2
+        ],
+        [
+          4.37841,
+          -0.944745,
+          5
+        ],
+        [
+          0.22658,
+          0.224644,
+          5
+        ],
+        [
+          6.12891,
+          -0.153668,
+          1
+        ],
+        [
+          7.05519,
+          0.697573,
+          3
+        ],
+        [
+          -0.69331,
+          -0.639083,
+          1
+        ],
+        [
+          2.18108,
+          0.819485,
+          5
+        ],
+        [
+          -5.56863,
+          0.655278,
+          4
+        ]
+      ],
+      "library": [
+        [
+          "课程归档",
+          "sources/#course-archive"
+        ],
+        [
+          "便携教材",
+          "textbook/"
+        ],
+        [
+          "期末速查",
+          "#final-cheatsheet"
+        ]
+      ],
+      "workTabs": [
+        [
+          "作业列表",
+          "assignments/"
+        ],
+        [
+          "神经网络实验",
+          "assignments/assignment-1/"
+        ],
+        [
+          "回归实验",
+          "assignments/assignment-2/"
+        ]
+      ]
+    },
+    "cs5489": {
+      "slug": "Machine_Learning-learning-notes-and-files-CityUHK-cs5489",
+      "short": "机器学习",
+      "shortEn": "ML"
+    },
+    "cs5494": {
+      "slug": "Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494",
+      "short": "生成式 AI",
+      "shortEn": "GenAI"
+    },
+    "cs5495": {
+      "slug": "Explainable_AI-learning-notes-and-files-CityUHK-cs5495",
+      "short": "可解释 AI",
+      "shortEn": "XAI"
+    },
+    "cs6480": {
+      "slug": "AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes",
+      "short": "多智能体",
+      "shortEn": "Multiagent AI"
+    }
+  }
+}

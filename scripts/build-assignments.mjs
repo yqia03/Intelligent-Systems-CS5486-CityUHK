@@ -25,8 +25,11 @@ export async function buildAssignments({ shell, url, searchIndex, repository }) 
     visit(doc);
     searchIndex.push(...records.map(r => ({ kind: 'assignment', label: `Assignment ${a.number}`, week: a.id, weekTitle: `Assignment ${a.number} 作业${a.number} ${a.title}`, title: r.title, breadcrumb: `作业 · Assignment ${a.number}`, href: url(route(a)) + '#' + r.anchor, text: norm(r.text) })).filter(r => r.text));
   }
-  const cards = assignments.map(a => `<li><a class="assignment-card" href="${url(route(a))}"><span class="site-eyebrow">Assignment ${a.number}</span><h2>${esc(a.title)}</h2><p>${esc(a.summary)}</p><span class="assignment-card-status ${a.completed ? '' : 'assignment-status-pending'}">${esc(a.status)}</span><span class="assignment-card-meta">${esc(a.due)} 截止 · ${a.points} 分 <span aria-hidden="true">→</span></span></a></li>`).join('');
-  await write('dist/assignments/index.html', shell({ title: '课程作业与个人解答', route: 'assignments/', body: `<div class="assignment-index"><header class="assignment-header"><p class="site-eyebrow">CS5486 · ASSIGNMENTS</p><h1>课程作业与个人解答</h1><p class="site-lead">先读题目要求，再对照题面和个人解答。</p><p>Assignment 1 和 2 可查看个人解答。Assignment 3 仅提供题面。</p></header><ol class="assignment-card-grid">${cards}</ol><p class="assignment-source-note">这些是个人解答，不是官方答案。<a href="${url('about/')}">来源与许可说明</a></p></div>` }));
+  const tasks = assignments.map(a => ({
+    label: 'Assignment ' + a.number, title: a.title, summary: a.summary, target: route(a),
+    status: a.status, pending: !a.completed, meta: a.due + ' 截止 · ' + a.points + ' 分',
+  }));
+  await write('dist/assignments/index.html', await shell({ title: '课程作业与个人解答', route: 'assignments/', tasks, body: `<div class="assignment-index"><header class="assignment-header"><h1>课程作业与个人解答</h1><p class="site-lead">先读题目要求，再对照题面和个人解答。</p><p>Assignment 1 和 2 可查看个人解答。Assignment 3 仅提供题面。</p></header><p class="assignment-source-note">这些是个人解答，不是官方答案。<a href="${url('about/')}">来源与许可说明</a></p></div>` }));
   for (const a of assignments) {
     const downloads = [...a.downloads];
     if (a.number === 2) downloads.push({ path: 'dependencies/LSSVMlabv1_8_R2009b_R2011a.zip', label: 'LS-SVMlab 1.8 依赖包', format: 'ZIP', note: '原始第三方依赖；许可与来源见包内文件及仓库说明。' });
@@ -38,7 +41,7 @@ export async function buildAssignments({ shell, url, searchIndex, repository }) 
     const content = await read(`source/assignments/${a.id}.html`);
     const body = `<article class="site-document assignment-document"><nav aria-label="作业导航" class="assignment-breadcrumb"><a href="${url('assignments/')}">← 全部作业</a><span>Assignment ${a.number}</span></nav><header class="assignment-header"><p class="site-eyebrow">CS5486 · ASSIGNMENT ${a.number}</p><h1 id="page-title">${esc(a.title)}</h1><p class="site-lead">${esc(a.summary)}</p><dl class="assignment-facts"><div><dt>截止时间</dt><dd>${esc(a.due)}</dd></div><div><dt>分值</dt><dd>${a.points} 分</dd></div><div><dt>发布状态</dt><dd>${esc(a.status)}</dd></div></dl></header><nav aria-label="本页目录" class="assignment-page-nav"><a href="#requirements">题目要求</a><a href="#original">原题截图</a>${a.completed ? '<a href="#solution">个人解答</a><a href="#downloads">报告与文件</a>' : '<a href="#publication-status">完成状态</a>'}</nav>${requirements}${original}${content}${figures}${files}${related}<p class="assignment-source-note">${a.completed ? '个人解答记录了实验做法和结果。' : '本页暂未发布个人解答。'}<a href="${url('about/')}">来源与许可说明</a></p></article>`;
     index(body, a);
-    await write(`dist/${route(a)}index.html`, shell({ title: `Assignment ${a.number}｜${a.title}`, route: route(a), body }));
+    await write(`dist/${route(a)}index.html`, await shell({ title: `Assignment ${a.number}｜${a.title}`, route: route(a), body }));
   }
   return assignments.map(a => ({ id: a.id, number: a.number, completed: a.completed, href: url(route(a)) }));
 }

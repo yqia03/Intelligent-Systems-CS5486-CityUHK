@@ -136,31 +136,31 @@
     },
     {
       "path": "chapters/week02.html",
-      "sha256": "c2a8f407e46d981acaf80b98be7e4bd9a14f17d8f5cf7a2b0754a726164c28ba"
+      "sha256": "2b75639fd096864d4ea736fd7e68563f2c46291ce91c3cecd1e25701515c4a5d"
     },
     {
       "path": "chapters/week03.html",
-      "sha256": "c4c508f76176a28ea21638b306842ac30e19ef385712e20f57978d680cc8e7fa"
+      "sha256": "12a1eef76030c1cf6dee953a459e57ec7498e10db833529b8bf62cac95f115ab"
     },
     {
       "path": "chapters/week04.html",
-      "sha256": "f0e1fc2c6d220d73c0d958305f7fc8d98b87aedd02a04e4588d8873b1d9d5eab"
+      "sha256": "b3a6adf818657c888a7e77cfda9dec35e914442add94bfe1e17a73bd464cb8a0"
     },
     {
       "path": "chapters/week05.html",
-      "sha256": "9b9b0247afc0caf218f61057d518af110ace80ad845c0dc392857d68247f9619"
+      "sha256": "574d312dc5f214da262862b60fd81bb5a295f6ed7aa2132f7830bfe3f9157e9f"
     },
     {
       "path": "chapters/week06.html",
-      "sha256": "01c5a530811ad42747b74c9c59cd03611b9be3b8961a2eb6db6bdb1a17d90215"
+      "sha256": "547ff732e61a0526ad4787768b73d55fecc433f96832add1856d53dc7635b986"
     },
     {
       "path": "chapters/week07.html",
-      "sha256": "156024289c634b48d349aeaa8d7dd87f932b56d187b35bc2afc48c134cfc8215"
+      "sha256": "eb61bee2de3b509125846e5fddbbb7764fc5726cf4e2061fa2a7aa5827a5e100"
     },
     {
       "path": "chapters/week08.html",
-      "sha256": "f3f37afe4c6829e33d5dda05ffbb59b1b7bb4f885765acd799a3034cee5deec4"
+      "sha256": "d7e762d6ca631ff3455b06300bda6cfa2bf0b0395df89b033898666e890c36f4"
     },
     {
       "path": "chapters/week09.html",
@@ -176,7 +176,7 @@
     },
     {
       "path": "chapters/week12.html",
-      "sha256": "0a399a8605774cf483347d60ef4c4cbcdb15d561a9116ff6c1528871b263f792"
+      "sha256": "28ad272c96eaa1fa8d64a2de06d111fa4d11135cd7e192780b30011269f9361a"
     },
     {
       "path": "index.html",
@@ -184,7 +184,7 @@
     },
     {
       "path": "references.html",
-      "sha256": "69c7b08b1e28008b07e286be993b25027f6929df3c8f1f046c177f4f3789667c"
+      "sha256": "a66d22ac3f35bebf7843b1a7f793509385ed18d47b12371cba151ea7317b6b01"
     }
   ],
   "sections": [

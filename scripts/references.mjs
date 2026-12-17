@@ -3,6 +3,11 @@ import { all, attr, hasClass, set, text, norm, esc, parse, sourceReferenceId, pa
 const isCourseFile = value => /\.(pdf|pptx)(?:#|$)/i.test(value) && !/^https?:/i.test(value);
 const anchorNodes = (node) => all(node, n => n.tagName === 'a' && attr(n, 'href'));
 const protectedTags = new Set(['math', 'svg', 'img', 'pre', 'code']);
+// The original mirror is gone. Caltech's author record includes the same paper and a PDF.
+export function stableReferenceLinks(value) {
+  return value.replaceAll('https://redwood.berkeley.edu/wp-content/uploads/2018/08/hopfield84.pdf',
+    'https://authors.library.caltech.edu/records/rhj8z-8dj90');
+}
 export function pathForReference(catalog, file) {
   const matches = catalog.files.filter(item =>
     path.posix.basename(item.path) === file || path.posix.basename(item.source_relative_path || '') === file);
@@ -18,7 +23,7 @@ export function collectReferences(body, week, refs, external) {
       refs.captionCredits.push({week,anchor:heading,credit:norm(text(node))});
     }
     if (node.tagName !== 'a') continue;
-    const href = attr(node, 'href') || '';
+    const href = stableReferenceLinks(attr(node, 'href') || '');
     const definitions = isCourseFile(href)
       ? [refs, sourceReferenceId(href), () => ({ id:sourceReferenceId(href), file:decodeURIComponent(href.split('#')[0]).split('/').pop(), page:/#page=(\d+)/.exec(href)?.[1] || null })]
       : /^https?:\/\//i.test(href) ? [external, href, () => ({ href, labels: [] })] : null;
@@ -216,7 +221,7 @@ function exportArchive(catalog, linkFor) {
   return `<section id="course-archive"><h2>课程材料归档</h2><p>2026 年 12 月 6 日导出的课件、教程与补充阅读。PDF 可按页查阅，PowerPoint 保留原始幻灯片。</p>${sections.join('')}</section>`;
 }
 
-export function referenceBody({refs, external, catalog, linkFor, contextFor, back}) {
+export function referenceBody({refs, external, catalog, linkFor, contextFor, back, showCourse=true}) {
   const grouped = new Map();
   for (const ref of refs.values()) {
     if (!grouped.has(ref.file)) grouped.set(ref.file, []);
@@ -232,5 +237,6 @@ export function referenceBody({refs, external, catalog, linkFor, contextFor, bac
     return `<li><a href="${esc(r.href)}">${esc(title)}</a></li>`;
   }).join('');
   const credits = (refs.captionCredits || []).map(c=>`<li>${contextFor(c)}：${esc(c.credit)}</li>`).join('');
-  return `<div class="site-document"><p class="site-eyebrow">CS5486 · INTELLIGENT SYSTEMS</p><h1>References（参考资料）</h1><p class="site-lead">课件、教程和论文集中收录在这里。页码从 PDF 的第一页起算。</p><p><a href="${esc(back)}">返回教材目录</a> · <a href="#course-archive">本次导出的全部原件</a></p>${exportArchive(catalog, linkFor)}${groups}<section id="notes"><h2>课件与论文的勘误及限制</h2><ul><li>新版课件第 305 页的一条说明把 Mamdani 的模糊集后件写到了 T–S 名下。按第 306–307 页的公式，T–S 的每条规则先产生数值后件，再按激活度加权平均。</li><li>Kosko 论文刊页 54 的权重表有两项与原模式的外积和不符。刊页 58 的时序矩阵也有一项符号差异。第 7 周列出了重算的权重、能量和两个方向的回忆结果。</li><li>模糊控制算例没有给全输出隶属函数，不能只凭图验证课件中的质心值 70。</li><li>遗传算法中的 Inversion 通常指把一段编码倒序。原图没有清楚标出具体操作。</li><li>粒子群实验的 500 与 5000 次迭代记载不一致；教材中的算例不依赖这个次数。</li></ul></section>${others?`<section><h2>论文与在线文档</h2><ul>${others}</ul></section>`:''}${credits?`<section><h2>图表出处</h2><ul>${credits}</ul></section>`:''}</div>`;
+  const label=showCourse ? '<p class="site-eyebrow">CS5486 · INTELLIGENT SYSTEMS</p>' : '';
+  return `<div class="site-document">${label}<h1>References（参考资料）</h1><p class="site-lead">课件、教程和论文集中收录在这里。页码从 PDF 的第一页起算。</p><p><a href="${esc(back)}">返回教材目录</a> · <a href="#course-archive">本次导出的全部原件</a></p>${exportArchive(catalog, linkFor)}${groups}<section id="notes"><h2>课件与论文的勘误及限制</h2><ul><li>新版课件第 305 页的一条说明把 Mamdani 的模糊集后件写到了 T–S 名下。按第 306–307 页的公式，T–S 的每条规则先产生数值后件，再按激活度加权平均。</li><li>Kosko 论文刊页 54 的权重表有两项与原模式的外积和不符。刊页 58 的时序矩阵也有一项符号差异。第 7 周列出了重算的权重、能量和两个方向的回忆结果。</li><li>模糊控制算例没有给全输出隶属函数，不能只凭图验证课件中的质心值 70。</li><li>遗传算法中的 Inversion 通常指把一段编码倒序。原图没有清楚标出具体操作。</li><li>粒子群实验的 500 与 5000 次迭代记载不一致；教材中的算例不依赖这个次数。</li></ul></section>${others?`<section><h2>论文与在线文档</h2><ul>${others}</ul></section>`:''}${credits?`<section><h2>图表出处</h2><ul>${credits}</ul></section>`:''}</div>`;
 }

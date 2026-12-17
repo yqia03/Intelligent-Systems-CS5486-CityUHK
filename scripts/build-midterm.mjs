@@ -41,6 +41,6 @@ export async function buildMidterm({shell,url,manifest,references,external,searc
  }
  visit(body);searchIndex.push(...records.map(r=>({...r,text:norm(r.text)})).filter(r=>r.text));
  const toc=`<ol class="site-chapter-list">${headings(doc).map(h=>`<li class="site-toc-level-${h.tagName[1]}"><a href="#${esc(attr(h,'id'))}">${esc(norm(text(h)))}</a></li>`).join('')}</ol>`;
- await write('dist/midterm/index.html',shell({title:'期中考试复习特别篇：从基础到 MAXNET',route:'midterm/',week:meta,toc,body:`<div class="lesson-content">${serializeOuter(bookHeader(doc))}${exam}${serializeOuter(body)}</div>`}));
+ await write('dist/midterm/index.html',await shell({title:'期中考试复习特别篇：从基础到 MAXNET',route:'midterm/',week:meta,toc,body:`<div class="lesson-content">${serializeOuter(bookHeader(doc))}${exam}${serializeOuter(body)}</div>`}));
  return meta;
 }
