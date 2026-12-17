@@ -201,3 +201,41 @@ if (week) {
     } finally { afterPrint(); button.disabled = false; button.textContent = week === 'midterm' ? '打印复习篇' : '打印本周'; }
   });
 }
+
+// CityUHK coursework navigation. Keep the handbook usable without the portfolio.
+;(() => {
+  const header = document.querySelector('.site-header, .sitebar, .book-bar, .u-header');
+  if (!header || document.querySelector('.ai-nav')) return;
+  const course = '5486';
+  const nav = document.createElement('nav');
+  nav.className = 'ai-nav';
+  nav.setAttribute('aria-label', 'CityUHK 课程切换');
+  nav.innerHTML = `
+    <a class="ai-overview" href="https://yqia03.github.io/CityUHK-AI-Coursework/zh.html"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="m2 11 14-7 14 7-14 7z" fill="currentColor"/><path d="m2 16 14 7 14-7M2 21l14 7 14-7"/></svg><span>课程总览</span></a>
+    <a href="https://yqia03.github.io/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486/" aria-label="CS5486 智能系统" aria-current="true"><span class="ai-number">5486</span><span class="ai-label">智能系统</span></a>
+    <a href="https://yqia03.github.io/Machine_Learning-learning-notes-and-files-CityUHK-cs5489/" aria-label="CS5489 机器学习"><span class="ai-number">5489</span><span class="ai-label">机器学习</span></a>
+    <a href="https://yqia03.github.io/Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494/" aria-label="CS5494 生成式 AI"><span class="ai-number">5494</span><span class="ai-label">生成式 AI</span></a>
+    <a href="https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/" aria-label="CS5495 可解释 AI"><span class="ai-number">5495</span><span class="ai-label">可解释 AI</span></a>
+    <a href="https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/" aria-label="CS6480 多智能体"><span class="ai-number">6480</span><span class="ai-label">多智能体</span></a>
+  `;
+  header.before(nav);
+
+  const hero = document.querySelector('.site-hero, .u-home .u-hero');
+  if (!hero) return;
+  document.body.classList.add('ai-cover');
+  hero.classList.add('ai-hero');
+  const title = hero.querySelector('h1');
+  title.textContent = '智能系统';
+  hero.querySelector('.u-kicker, .site-eyebrow').textContent = 'CS' + course + '  /  Intelligent Systems';
+  const feature = document.createElement('div');
+  feature.className = 'ai-feature';
+  feature.innerHTML = `
+    <a href="https://github.com/yqia03/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486/blob/main/assignments/assignment-2/solution/assignment-2-report.md">
+      <span>实验报告 ↗</span>
+      <strong>两种支持向量回归模型对比</strong>
+      <small>用 MATLAB 在同一组 100 个样本上比较两种模型。五折交叉验证中，ε-SVR 和 LS-SVM 的均方误差分别为 0.037405 和 0.037464。</small>
+    </a>
+    <a href="https://github.com/yqia03/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486">课程仓库 ↗</a>
+  `;
+  hero.append(feature);
+})();

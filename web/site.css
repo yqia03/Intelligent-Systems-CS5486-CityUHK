@@ -267,3 +267,85 @@ mark {background:var(--accent-soft);color:var(--accent);font-weight:600;border-r
 @media(max-width:900px) {.assignment-card-grid {grid-template-columns:1fr}.assignment-card {gap:10px}.assignment-card>p {margin-bottom:6px}.assignment-card-status {margin-top:0}}
 @media(max-width:600px) {.site-header-actions>a.site-assignment-entry {margin:0;font-size:.74rem;min-height:40px;display:flex;align-items:center}.assignment-index {margin-top:35px}.assignment-facts {grid-template-columns:1fr 1fr}.assignment-facts>div:last-child {grid-column:1/-1}.assignment-downloads {grid-template-columns:1fr}.assignment-card {padding:20px}.assignment-figure {padding:7px}.assignment-table-wrap table {font-size:.73rem}.assignment-document ol,.assignment-document ul:not(.assignment-downloads) {padding-left:1.35rem}}
 @media print {.assignment-page-nav {display:none}.assignment-document {max-width:none;margin:0}.assignment-table-wrap {overflow:visible}.assignment-table-wrap table {min-width:0;font-size:9pt}.assignment-figure {break-inside:avoid}.assignment-facts {grid-template-columns:1fr 1fr 1fr}.assignment-downloads {grid-template-columns:1fr 1fr}}
+
+/* Cross-course navigation and the featured work on the handbook cover. */
+body .ai-nav {
+  display:flex; align-items:center; gap:clamp(8px,2.5vw,36px); margin:0;
+  background:var(--accent-soft); border-bottom:1px solid var(--line);
+  padding:0 max(24px,calc((100% - 1128px)/2)); font:600 14px/1.4 var(--font-body);
+}
+body .ai-nav a {
+  display:inline-flex; align-items:center; gap:6px; white-space:nowrap;
+  text-decoration:none; min-height:44px; color:var(--ink);
+  box-shadow:inset 0 -3px transparent; border:0; padding:0; margin:0;
+}
+body .ai-nav a:is(:hover,[aria-current]), body .ai-nav a.ai-overview {
+  color:var(--accent)
+}
+body .ai-nav a:is(:hover,[aria-current]) {box-shadow:inset 0 -3px var(--accent)}
+body .ai-nav .ai-overview {margin-right:auto}
+.ai-overview svg {width:23px; height:23px}
+.ai-nav .ai-number {display:none}
+body.ai-cover :is(.site-header,.sitebar,.book-bar) {
+  padding-inline:max(24px,calc((100% - 1128px)/2)); min-height:64px;
+}
+body.ai-cover main:is(.site-page,#main) {padding-top:0}
+body.ai-cover .ai-hero {
+  display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);
+  column-gap:clamp(24px,5vw,72px); align-items:start;
+  padding:42px 0 34px; margin:0 0 26px; border-bottom:1px solid var(--line)
+}
+.ai-hero > :not(.ai-feature) {grid-column:1; min-width:0}
+body.ai-cover .ai-hero :is(.site-eyebrow,.u-kicker) {
+  font:600 13px/1.6 ui-monospace,monospace; letter-spacing:.06em;
+  margin:0 0 12px; color:var(--accent); text-transform:uppercase
+}
+body.ai-cover .ai-hero h1 {
+  font:670 clamp(32px,4.4vw,56px)/1.2 var(--font-body); color:var(--ink);
+  letter-spacing:-.04em; text-wrap:balance; margin:0 0 16px
+}
+body.ai-cover .ai-hero h1+p {margin:0 0 20px; font-size:16px; line-height:1.75; color:var(--muted)}
+body.ai-cover .ai-hero :is(.u-flow,.site-hero-actions) {gap:9px; margin:0; flex-wrap:wrap}
+body.ai-cover .ai-hero :is(.u-chip,.site-secondary,.site-primary) {
+  font:600 14px/1.5 var(--font-body); padding:9px 13px; border-radius:6px;
+  border:1px solid var(--line); text-decoration:none; height:auto; max-width:100%
+}
+body.ai-cover .ai-hero :is(.site-primary,.u-primary) {
+  color:var(--paper); background:var(--accent); border-color:var(--accent)
+}
+body.ai-cover .ai-hero :is(.u-chip,.site-secondary,.site-primary):hover {border-color:var(--accent);text-decoration:underline}
+body.ai-cover .ai-feature {
+  display:flex; flex-direction:column; grid-column:2; grid-row:1 / span 6;
+  align-self:center; text-align:left; border-radius:10px; overflow:hidden;
+  background:var(--accent-soft); padding:22px 24px; color:var(--ink)
+}
+body.ai-cover .ai-feature a {
+  display:block; color:var(--accent); text-decoration:none; border:0;
+  font:600 14px/1.5 var(--font-body); background:none
+}
+.ai-feature :is(span,strong,small){display:block}
+body.ai-cover .ai-feature strong {font-size:22px; line-height:1.35; color:var(--ink); margin:10px 0}
+body.ai-cover .ai-feature small {font-size:15px; font-weight:400; color:var(--ink); line-height:1.7}
+body.ai-cover .ai-feature a+a {border-top:1px solid color-mix(in srgb,var(--accent) 25%,transparent); padding-top:13px; margin-top:17px}
+body.ai-cover .ai-feature a:hover strong,body.ai-cover .ai-feature a+a:hover {text-decoration:underline}
+@media(max-width:850px){
+  body .ai-nav .ai-label {display:none}
+  body .ai-nav .ai-number {display:inline}
+  body .ai-nav {padding:0 14px; gap:3vw; font-size:13px}
+  body.ai-cover :is(.site-header,.sitebar,.book-bar) {padding-inline:14px}
+  body.ai-cover .ai-hero {display:block; padding:26px 0}
+  body.ai-cover .ai-feature {margin-top:22px; padding:17px}
+  body.ai-cover .ai-feature strong {font-size:19px}
+}
+@media(max-width:420px){
+  body .ai-nav {gap:0; justify-content:space-between; font-size:12px; padding:0 10px}
+  body .ai-nav .ai-overview {margin:0; gap:4px}
+  .ai-overview svg {width:18px}
+}
+@media print{body .ai-nav, body.ai-cover .ai-feature {display:none} body.ai-cover .ai-hero {display:block}}
+body.ai-cover .book-layout {display:block; width:100%; max-width:none; padding:0; margin:0}
+body.ai-cover .book-header {padding-bottom:0; border:0; margin-bottom:28px}
+body.ai-cover .book-header>.eyebrow,body.ai-cover .reading>.badge {display:none}
+body.ai-cover .skip-link:not(:focus) {position:absolute; left:-10000px}
+body.ai-cover .ai-hero h1 {word-break:normal; text-wrap:balance}
+body.ai-cover .ai-hero .ai-feature strong {text-wrap:balance}
