@@ -211,7 +211,7 @@ if (week) {
   nav.className = 'ai-nav';
   nav.setAttribute('aria-label', 'CityUHK 课程切换');
   nav.innerHTML = `
-    <a class="ai-overview" href="https://yqia03.github.io/CityUHK-AI-Coursework/zh.html"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="m2 11 14-7 14 7-14 7z" fill="currentColor"/><path d="m2 16 14 7 14-7M2 21l14 7 14-7"/></svg><span>课程总览</span></a>
+    <a class="ai-overview" href="https://yqia03.github.io/CityUHK-MScAI-Coursework/zh.html"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="m2 11 14-7 14 7-14 7z" fill="currentColor"/><path d="m2 16 14 7 14-7M2 21l14 7 14-7"/></svg><span>课程总览</span></a>
     <a href="https://yqia03.github.io/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486/" aria-label="CS5486 智能系统" aria-current="true"><span class="ai-number">5486</span><span class="ai-label">智能系统</span></a>
     <a href="https://yqia03.github.io/Machine_Learning-learning-notes-and-files-CityUHK-cs5489/" aria-label="CS5489 机器学习"><span class="ai-number">5489</span><span class="ai-label">机器学习</span></a>
     <a href="https://yqia03.github.io/Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494/" aria-label="CS5494 生成式 AI"><span class="ai-number">5494</span><span class="ai-label">生成式 AI</span></a>
