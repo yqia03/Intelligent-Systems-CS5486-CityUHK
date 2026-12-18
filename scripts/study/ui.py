@@ -10,9 +10,10 @@ HUB = CATALOG['hub']
 COURSES = CATALOG['courses']
 ORIGIN = f'https://{OWNER}.github.io/'
 GIT = f'https://github.com/{OWNER}/'
-VERSION = '2.0.0'
+VERSION = '2.0.1'
 
 PATHS = {
+    'star':'M12 2.5l3 6.1 6.7 1-4.85 4.73L18 21l-6-3.15L6 21l1.15-6.67L2.3 9.6l6.7-1z',
     'brand':'M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17',
     'list':'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11',
     'search':'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
@@ -209,12 +210,18 @@ class Page:
 <p id="site-search-status" role="status" aria-live="polite">{tip}</p>
 <ol id="site-search-results"></ol></dialog>'''
 
+    def support_link(self):
+        message=('If this site helped you, star the repository on GitHub to support the author.'
+                 if self.en else '如果本站对您有帮助，欢迎在 GitHub 上点一颗 Star 支持作者。')
+        return (f'<a class="repo-support" href="{self.repo}" target="_blank" rel="noopener noreferrer">'
+                f'{icon("star")}<span>{message}</span></a>')
+
     def footer(self):
         lang=self.en
         links=(f'<a href="{self.url(self.course["refs"])}">参考资料</a><a data-overview href="{self.overview}">课程总览</a>' if self.course else
                f'<a href="{GIT.rstrip("/")}">GitHub</a>')
         notice='Personal study notes by UWay · Sources retain their original rights.' if lang else 'UWay 个人学习笔记 · 第三方资料版权归原作者所有'
-        return f'''<footer class="study-footer"><div class="wrap"><span>{notice}</span><nav>{links}
+        return f'''<footer class="study-footer"><div class="wrap"><div class="footer-credit">{self.support_link()}<span>{notice}</span></div><nav>{links}
 <a href="{self.repo}">{"Source" if lang else "源码"} {icon('out')}</a>
 <a href="#top">{"Top" if lang else "返回顶部"} {icon('up')}</a></nav></div></footer>'''
 

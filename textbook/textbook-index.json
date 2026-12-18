@@ -132,59 +132,59 @@
   "pages": [
     {
       "path": "chapters/week01.html",
-      "sha256": "d8cfa0c77b0c86fa0d7a06f46ad039f8489c1d7b4c27a979311d8c642582c5cd"
+      "sha256": "a8cf8eede5b9bbf7f68d2febb81c3560e204e0dbc44286f18abb3d2e297a0414"
     },
     {
       "path": "chapters/week02.html",
-      "sha256": "2b75639fd096864d4ea736fd7e68563f2c46291ce91c3cecd1e25701515c4a5d"
+      "sha256": "23ac7868304d346a0c1c8f8c368eaafc2dd491bb6b0274fd3ab8d2b101171509"
     },
     {
       "path": "chapters/week03.html",
-      "sha256": "12a1eef76030c1cf6dee953a459e57ec7498e10db833529b8bf62cac95f115ab"
+      "sha256": "8746972baecfc6c1e08283ad1600ca62f635feba85eed33c15ad1699ee71915c"
     },
     {
       "path": "chapters/week04.html",
-      "sha256": "b3a6adf818657c888a7e77cfda9dec35e914442add94bfe1e17a73bd464cb8a0"
+      "sha256": "02bbe2bb32baf60fd998e142f94b4051ed6e88c505d378e3f02cf860133271c6"
     },
     {
       "path": "chapters/week05.html",
-      "sha256": "574d312dc5f214da262862b60fd81bb5a295f6ed7aa2132f7830bfe3f9157e9f"
+      "sha256": "24fc850b5847022450074b426d5628a6a5c7e7635c3703e9623d99ae8ae49ea8"
     },
     {
       "path": "chapters/week06.html",
-      "sha256": "547ff732e61a0526ad4787768b73d55fecc433f96832add1856d53dc7635b986"
+      "sha256": "07e5a517065bbc05fc48e622ab58a1d27532519bb74e4b6bb978f91a93887e4f"
     },
     {
       "path": "chapters/week07.html",
-      "sha256": "eb61bee2de3b509125846e5fddbbb7764fc5726cf4e2061fa2a7aa5827a5e100"
+      "sha256": "6564fb8b360d96d95996b52eade75f128bbb5052909b6ebb67fc3ecc13e43ef9"
     },
     {
       "path": "chapters/week08.html",
-      "sha256": "d7e762d6ca631ff3455b06300bda6cfa2bf0b0395df89b033898666e890c36f4"
+      "sha256": "4eafcb477ca54c3fbbf21caa813bb3dd3c6436257b182c9ed62a8544ac4c33ca"
     },
     {
       "path": "chapters/week09.html",
-      "sha256": "99e5e60bf3518b37e8ff1f6d4eafdf3d8118008f093e4f2e33acdd3f9fa99b29"
+      "sha256": "cd9e00d8a299008eee97ad583f51587c5422ae5e95751ececbd873a1818881c6"
     },
     {
       "path": "chapters/week10.html",
-      "sha256": "516bb7141b4a960ababc868db59965ed238abe68ebe38a9c7aab0607e65041f1"
+      "sha256": "0e206034e56c441ff608c14943d3d07cab3950ad4c01e6bd405abc6ec9c16f0b"
     },
     {
       "path": "chapters/week11.html",
-      "sha256": "d19fc556700c19c5a0c5c746040e99ef9b6942fdff8978cc3ae800935f0df7fc"
+      "sha256": "7cfb0a13ffb8be39a421730a648caac842a59e09084afdf3c40d4ff480a66854"
     },
     {
       "path": "chapters/week12.html",
-      "sha256": "28ad272c96eaa1fa8d64a2de06d111fa4d11135cd7e192780b30011269f9361a"
+      "sha256": "1e057a5864df1720613e333daf1af1c7d92bd1ee2139574be610727ba1b750e7"
     },
     {
       "path": "index.html",
-      "sha256": "6cb14bb3b728c7cbee5e7b282d2314ac6e327883fcecc36dca2203a07d9c6bdd"
+      "sha256": "a0383bfeccf2a24f053378c7c8e769ef54c1e3adbef4068122be3a966a42aed3"
     },
     {
       "path": "references.html",
-      "sha256": "a66d22ac3f35bebf7843b1a7f793509385ed18d47b12371cba151ea7317b6b01"
+      "sha256": "7152da7b18fe727e5a70301f22282011327ed7ea9662eade41c33d103d71e41c"
     }
   ],
   "sections": [

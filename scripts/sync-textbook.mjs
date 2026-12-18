@@ -1,5 +1,5 @@
 import { root, json, sha, fs, path } from './lib.mjs';
-import { portableLayout } from './portable-layout.mjs';
+import { portableLayout, portableFooter } from './portable-layout.mjs';
 import { stableReferenceLinks } from './references.mjs';
 
 // The source is the course textbook beside the repository. The index is the
@@ -75,6 +75,7 @@ for (const page of index.pages) {
   let portable = transform(bytes.toString('utf8'), page.path, `textbook/${page.path}`, true);
   if (page.path.startsWith('chapters/')) portable = portableLayout(portable);
   if (page.path === 'references.html') portable = stableReferenceLinks(portable);
+  portable = portableFooter(portable);
   await fs.writeFile(path.join(root, 'textbook', page.path), portable);
   page.sha256 = sha(portable);
   const match = /^chapters\/week(\d\d)\.html$/.exec(page.path);

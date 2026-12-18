@@ -166,6 +166,10 @@ html[data-course="cs6480"] .opening h1 {font-size:clamp(37px,3.6vw,52px)}
 .study-footer {border-top:1px solid var(--line);margin-top:44px;color:var(--muted);font-size:13px}
 .study-footer>div {justify-content:space-between;gap:8px 24px;padding:24px 0 36px}
 .study-footer nav,.jump {gap:8px 22px}
+.footer-credit {display:grid;justify-items:start;gap:4px;text-wrap:balance}
+.study-footer .repo-support {display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:600;color:var(--accent)}
+.repo-support .ico-star {flex:none}
+.repo-support:hover .ico-star {fill:currentColor}
 .overview-intro {padding-block:clamp(36px,5vw,68px);border-bottom:1px solid var(--line)}
 .overview-intro img {justify-self:end;width:100%;height:auto;max-height:230px;object-fit:contain}
 [data-theme="dark"] .overview-intro img {filter:brightness(1.65) saturate(.8)}
