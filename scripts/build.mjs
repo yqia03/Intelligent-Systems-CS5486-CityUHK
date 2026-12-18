@@ -9,6 +9,9 @@ import { root, read, json, write, sha, weekForFilename, all, attr, set, text, no
 const config = await json('site.config.json');
 const base = basePath(args().base || process.env.BASE_PATH || config.base);
 const url = p => base + p.replace(/^\/+/, '');
+// Published answer IDs originally included the project path in their hash input.
+// Preserve that namespace across renames. Only the current base is used for navigation.
+const answerNamespace = '/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486/';
 const manifest = await json('source/manifest.json');
 if (manifest.weeks.length !== 12) throw new Error('Import all twelve weeks before building');
 const docs = await Promise.all(manifest.weeks.map(async w => parse(await read(`source/weeks/${w.id}.html`))));
@@ -103,7 +106,8 @@ for (const [i, w] of manifest.weeks.entries()) {
       active = record(attr(n, 'id'), title, trail.map(t => t.title), aliases);
     } else if (saved) {
       if (!attr(n, 'id')) {
-        const seed = 'answer-' + sha(`${active.href}:${norm(text(n))}`).slice(0, 12);
+        const stableContext = answerNamespace + active.href.slice(base.length);
+        const seed = 'answer-' + sha(`${stableContext}:${norm(text(n))}`).slice(0, 12);
         let key = seed, suffix = 2; while (ids.has(key)) key = `${seed}-${suffix++}`;
         set(n, 'id', key); ids.add(key);
       }

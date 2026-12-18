@@ -153,6 +153,10 @@ await check('Search content and matching', async () => {
   }
   const answers = raw.filter(r => (!r.kind || r.kind === 'week') && r.title.startsWith('答案'));
   assert.equal(answers.length, totals.details, 'all collapsed answers must be indexed');
+  // Bookmarks into the first and last weeks must survive a Pages base change.
+  for (const bookmark of ['weeks/01/#answer-208bf89e6330','weeks/12/#answer-c5a739e68069']) {
+    assert(answers.some(r => r.href === site.base + bookmark), 'missing stable answer: ' + bookmark);
+  }
 });
 const report = { passed: failures.length === 0, pages: documents.size, links, totals, failures };
 await write('output/content-check.json', report);
