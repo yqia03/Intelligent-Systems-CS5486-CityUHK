@@ -10,8 +10,8 @@ export function stableReferenceLinks(value) {
 }
 export function pathForReference(catalog, file) {
   const matches = catalog.files.filter(item =>
-    path.posix.basename(item.path) === file || path.posix.basename(item.source_relative_path || '') === file);
-  return matches.find(item => item.path.startsWith('materials/') && /\.(pdf|pptx)$/i.test(item.path))?.path;
+    path.posix.basename(item.path) === file || path.posix.basename(item.archive_path || '') === file || path.posix.basename(item.source_relative_path || '') === file);
+  return matches.find(item => /^(?:Lecture|Tutorials|References)\//.test(item.path) && /\.(pdf|pptx)$/i.test(item.path))?.path;
 }
 export const encodePath = p => p.split('/').map(encodeURIComponent).join('/');
 export function collectReferences(body, week, refs, external) {
@@ -211,7 +211,7 @@ function polishReaderProse(body) {
 function exportArchive(catalog, linkFor) {
   const groups = [['lectures', '课程说明与课件'], ['tutorials', '教程'], ['papers', '论文与补充阅读']];
   const sections = groups.map(([directory, title]) => {
-    const records = catalog.files.filter(item => item.export_relative_path && item.path.startsWith('materials/' + directory + '/'));
+    const records = catalog.files.filter(item => item.export_relative_path && (item.archive_path || item.path).startsWith('materials/' + directory + '/'));
     const links = records.map(item => {
       const name = path.posix.basename(item.path);
       return `<li><a href="${esc(linkFor(item.path))}">${esc(name)}</a></li>`;

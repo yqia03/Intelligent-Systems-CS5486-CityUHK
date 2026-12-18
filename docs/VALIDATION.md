@@ -29,10 +29,10 @@ GitHub Actions 在部署前使用 Node.js 24 重新构建，并运行内容验�
 
 ## 公网验收（2026-10-10）
 
-- 已发布并访问：[CS5486 智能系统学习手册](https://yqia03.github.io/cs5486-learning-notes/)。
+- 已发布并访问：[CS5486 智能系统学习手册](https://yqia03.github.io/Intelligent-Systems-CS5486-CityUHK/)。
 - 对真实 Pages 地址运行完整 Chromium 验收：87 项通过，覆盖首页与十二周的三种宽度、两种主题及全部关键交互；无控制台错误或资源失败。
 - 视觉复核后改进了没有独立正文的父章节搜索摘要：使用子章节的原文摘录，不改教学正文。
-- 最终网站代码提交为 `c51b9da71165fa3f36a6f13ba6bb180d490b51c1`；[最终部署工作流](https://github.com/yqia03/cs5486-learning-notes/actions/runs/37967471708) 的 Node.js 24 构建、内容核对、87 项 Chromium 场景及 Pages 发布均成功。
+- 最终网站代码提交为 `c51b9da71165fa3f36a6f13ba6bb180d490b51c1`；[最终部署工作流](https://github.com/yqia03/Intelligent-Systems-CS5486-CityUHK/actions/runs/37967471708) 的 Node.js 24 构建、内容核对、87 项 Chromium 场景及 Pages 发布均成功。
 - 对最终公网版本再次用 Chromium 和 WebKit 检查：首页 HTTP 200、十二周入口、新版中文搜索摘要、结果小节跳转及深层链接刷新均通过。下载的 search-index.json 和 search-core.js 与最终本地构建 SHA-256 完全一致。
 - 公开仓库文件清单经 GitHub API 核对：无原始 PDF、提示词、node_modules、dist 或 output 测试产物。
 - 外部来源仍有 9 个地址无法由自动请求确认可访问性；保留原链接及说明，没有将访问保护误报为永久失效。
@@ -52,8 +52,8 @@ GitHub Actions 在部署前使用 Node.js 24 重新构建，并运行内容验�
 
 ### 本轮公网验收
 
-- 网站内容提交为 [`34928a1`](https://github.com/yqia03/cs5486-learning-notes/commit/34928a1ed509a6313f8671b578c7c8f7478ef15b)。[部署工作流](https://github.com/yqia03/cs5486-learning-notes/actions/runs/38743904017) 的构建、内容检查、Chromium验收与Pages部署全部成功。
-- 对真实 [GitHub Pages](https://yqia03.github.io/cs5486-learning-notes/) 再跑完整Chromium检查，92项全部通过，控制台错误和资源失败均为0；已实际点击新资料来源说明/回链、检查新内容搜索、答案和旧深层链接。
+- 网站内容提交为 [`34928a1`](https://github.com/yqia03/Intelligent-Systems-CS5486-CityUHK/commit/34928a1ed509a6313f8671b578c7c8f7478ef15b)。[部署工作流](https://github.com/yqia03/Intelligent-Systems-CS5486-CityUHK/actions/runs/38743904017) 的构建、内容检查、Chromium验收与Pages部署全部成功。
+- 对真实 [GitHub Pages](https://yqia03.github.io/Intelligent-Systems-CS5486-CityUHK/) 再跑完整Chromium检查，92项全部通过，控制台错误和资源失败均为0；已实际点击新资料来源说明/回链、检查新内容搜索、答案和旧深层链接。
 - 线上首页、第05/06周、search-index.json、site-manifest.json均HTTP 200，下载字节的SHA-256与本地正式子路径构建完全一致。线上新增公式、分类系统和负荷特征表截图已查看。
 - GitHub API读取本次提交的公开树，共75个条目，无原始PDF、提示词、备份、node_modules、dist或output测试产物。原有未跟踪提示词仍留在本机且未暂存。
 - 先同步远端两笔README更新，保留其精简版及说明，再加入本轮资料路径和记录链接；未强推。本文公网验收记录单独使用 `[skip ci]` 提交，不改变上述已验证的网站内容。

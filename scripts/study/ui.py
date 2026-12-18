@@ -10,7 +10,7 @@ HUB = CATALOG['hub']
 COURSES = CATALOG['courses']
 ORIGIN = f'https://{OWNER}.github.io/'
 GIT = f'https://github.com/{OWNER}/'
-VERSION = '2.0.1'
+VERSION = '2.1.0'
 
 PATHS = {
     'star':'M12 2.5l3 6.1 6.7 1-4.85 4.73L18 21l-6-3.15L6 21l1.15-6.67L2.3 9.6l6.7-1z',
@@ -155,8 +155,8 @@ class Page:
             active=' aria-current="location"' if self.lesson else ''
             directory=f'<button id="site-nav-open" aria-haspopup="dialog" aria-controls="site-navigation"{active}>{icon("list")}{"Contents" if self.en else "目录"}</button>'
         else:
-            title=f'<a class="course-lockup" href="{self.overview}"><b>{"Coursework" if self.en else "课程作品"}</b></a>'
-            local=f'<nav class="local-links"><a href="#courses">{"Course index" if self.en else "全部课程"}</a><a href="{GIT[:-1]}" data-profile>GitHub {icon("out")}</a></nav>'
+            title=f'<a class="course-lockup" href="{self.overview}"><b>{"UWay · Portfolio" if self.en else "UWay · 作品集"}</b></a>'
+            local=f'<nav class="local-links"><a href="#projects">{"Projects" if self.en else "精选项目"}</a><a href="#courses">{"Course index" if self.en else "全部课程"}</a><a href="{GIT[:-1]}" data-profile>GitHub {icon("out")}</a></nav>'
             directory=''
         search='Search' if self.en else '搜索'
         theme='Theme' if self.en else '主题'
@@ -221,6 +221,8 @@ class Page:
         links=(f'<a href="{self.url(self.course["refs"])}">参考资料</a><a data-overview href="{self.overview}">课程总览</a>' if self.course else
                f'<a href="{GIT.rstrip("/")}">GitHub</a>')
         notice='Personal study notes by UWay · Sources retain their original rights.' if lang else 'UWay 个人学习笔记 · 第三方资料版权归原作者所有'
+        if not self.course:
+            notice = 'UWay · Academic portfolio and student notes' if lang else 'UWay · 学术作品与个人学习笔记'
         return f'''<footer class="study-footer"><div class="wrap"><div class="footer-credit">{self.support_link()}<span>{notice}</span></div><nav>{links}
 <a href="{self.repo}">{"Source" if lang else "源码"} {icon('out')}</a>
 <a href="#top">{"Top" if lang else "返回顶部"} {icon('up')}</a></nav></div></footer>'''

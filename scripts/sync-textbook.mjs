@@ -14,7 +14,7 @@ const index = JSON.parse(await input('textbook-index.json'));
 if (index.schema_version !== 1 || index.generated_by !== 'learning-notes' || index.entry !== 'index.html' || !Array.isArray(index.pages) || !Array.isArray(index.sources)) throw new Error('Invalid textbook index');
 const catalog = await json('materials/catalog.json');
 function materialFor(sourcePath) {
-  let matches = catalog.files.filter(f => [f.source_relative_path, f.path, f.export_relative_path].includes(sourcePath) && /\.(pdf|pptx)$/i.test(f.path));
+  let matches = catalog.files.filter(f => [f.source_relative_path, f.path, f.export_relative_path, f.archive_path].includes(sourcePath) && /\.(pdf|pptx)$/i.test(f.path));
   if (!matches.length) matches = catalog.files.filter(f => path.posix.basename(f.source_relative_path) === path.posix.basename(sourcePath) && /\.(pdf|pptx)$/i.test(f.path));
   if (matches.length !== 1) throw new Error(`Cannot uniquely map textbook source: ${sourcePath}`);
   return matches[0];

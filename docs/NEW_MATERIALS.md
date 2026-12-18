@@ -6,12 +6,12 @@
 
 | 首次归档的原件 | 本次教材采用的内容 |
 | --- | --- |
-| [CS5486.pdf](../materials/lectures/CS5486.pdf) | 365 页。前 187 页与原分册对应，后 178 页中有 17 张在旧全学期课件中无对应页。第 6 周解释 MAXNET 的竞争差距，第 7、9 周补稳定性判据和退火接受率，第 10 周比较 Mamdani 与 T–S 后件，第 11、12 周连接自然选择、蚁群选路与 TSP。 |
-| [Bidirectional_associative_memories.pdf](../materials/papers/Bidirectional_associative_memories.pdf) | Kosko 论文，第 7 周用矩阵、内积和能量验证双向稳定、双极编码和时序检索，第 8 周介绍连续与自适应 BAM。刊页 54、58 的表印值与模式重算有差异，教材分别列明。 |
-| [Tutorial 10 Fuzzy Systems.pdf](../materials/tutorials/Tutorial%2010%20Fuzzy%20Systems.pdf) | 第 10 周贯穿温度曲线、截集、规则与风速。28°C 时中心平均为 59%，聚合面积的质心约为 63.85%。另解释模糊 C 均值中每个数据点的归属约束。 |
-| [Tutorial 9 BAM.pdf](../materials/tutorials/Tutorial%209%20BAM.pdf) | 第 7 周手算前向和反向更新，用带噪线索恢复配对，并检查另一线索的吸引域。 |
-| [Tutorial11_Evolutionary_Computation.pptx](../materials/tutorials/Tutorial11_Evolutionary_Computation.pptx) | 第 11 周手算一代六位染色体的锦标赛、交叉、变异与替换，再用四位串自测。输入数值与选择规则可逐步对照。 |
-| [Tutorial8_Hopfield_Networks.pptx](../materials/tutorials/Tutorial8_Hopfield_Networks.pptx) | 第 7 周用十条无向边复算五节点的纠错能量，比较零局部场的约定，并把像素恢复接到第 8 周的旅行商编码。 |
+| [CS5486.pdf](../Lecture/00/lecture-slides-365-pages.pdf) | 365 页。前 187 页与原分册对应，后 178 页中有 17 张在旧全学期课件中无对应页。第 6 周解释 MAXNET 的竞争差距，第 7、9 周补稳定性判据和退火接受率，第 10 周比较 Mamdani 与 T–S 后件，第 11、12 周连接自然选择、蚁群选路与 TSP。 |
+| [Bidirectional_associative_memories.pdf](../References/papers/bidirectional-associative-memories.pdf) | Kosko 论文，第 7 周用矩阵、内积和能量验证双向稳定、双极编码和时序检索，第 8 周介绍连续与自适应 BAM。刊页 54、58 的表印值与模式重算有差异，教材分别列明。 |
+| [Tutorial 10 Fuzzy Systems.pdf](../Tutorials/10/tutorial-10-fuzzy-systems.pdf) | 第 10 周贯穿温度曲线、截集、规则与风速。28°C 时中心平均为 59%，聚合面积的质心约为 63.85%。另解释模糊 C 均值中每个数据点的归属约束。 |
+| [Tutorial 9 BAM.pdf](../Tutorials/09/tutorial-09-bam.pdf) | 第 7 周手算前向和反向更新，用带噪线索恢复配对，并检查另一线索的吸引域。 |
+| [Tutorial11_Evolutionary_Computation.pptx](../Tutorials/11/tutorial-11-evolutionary-computation.pptx) | 第 11 周手算一代六位染色体的锦标赛、交叉、变异与替换，再用四位串自测。输入数值与选择规则可逐步对照。 |
+| [Tutorial8_Hopfield_Networks.pptx](../Tutorials/08/tutorial-08-hopfield-networks.pptx) | 第 7 周用十条无向边复算五节点的纠错能量，比较零局部场的约定，并把像素恢复接到第 8 周的旅行商编码。 |
 
 归档中的两份旧讲义分别为 187 页分册和 324 页全学期版。新版中的 17 张新增页按 PDF 物理页计为 190、208–209、252、254–255、298、305–307、311–312、336–340。网站参考资料可从新版页码返回对应章节。[便携版材料目录](../textbook/references.html#course-archive)
 

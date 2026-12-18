@@ -1,12 +1,23 @@
-import { root, read, json, write, all, attr, text, norm, esc, parse, fs, path } from './lib.mjs';
+import { sha, root, read, json, write, all, attr, text, norm, esc, parse, fs, path } from './lib.mjs';
 
 export async function buildAssignments({ shell, url, searchIndex, repository }) {
   const assignments = await json('source/assignments/assignments.json');
-  await fs.cp(path.join(root, 'assignments'), path.join(root, 'dist/assignments/files'), { recursive: true });
+  const published = await json('source/assignments/files.json');
+  for (const {source, download, sha256} of published) {
+    if (!/^Assignment\/(?:01|02|03)\//.test(source) || !/^assignment-[123]\//.test(download) ||
+        [source, download].some(name => name.split('/').some(part => !part || part === '.' || part === '..' || part.includes('\\')))) {
+      throw new Error('Invalid assignment path');
+    }
+    const src = path.join(root,source);
+    if (await fs.realpath(src) !== src || sha(await fs.readFile(src)) !== sha256) throw new Error('Changed assignment artifact: '+source);
+    const target = path.join(root, 'dist/assignments/files', download);
+    await fs.mkdir(path.dirname(target), {recursive:true});
+    await fs.copyFile(src, target);
+  }
   const route = a => `assignments/${a.id}/`;
   const fileURL = (a, file) => url(`assignments/files/${a.id}/${file}`);
   async function image(a, file, alt, caption, className = '') {
-    const bytes = await fs.readFile(path.join(root, 'assignments', a.id, file));
+    const bytes = await fs.readFile(path.join(root, 'dist/assignments/files', a.id, file));
     // All assignment brief and figure assets are PNGs. Explicit dimensions avoid
     // layout shifts; generated figures keep their original binary data.
     if (bytes.toString('hex', 0, 8) !== '89504e470d0a1a0a') throw new Error(`Expected PNG: ${file}`);
@@ -35,7 +46,7 @@ export async function buildAssignments({ shell, url, searchIndex, repository }) 
     if (a.number === 2) downloads.push({ path: 'dependencies/LSSVMlabv1_8_R2009b_R2011a.zip', label: 'LS-SVMlab 1.8 依赖包', format: 'ZIP', note: '原始第三方依赖；许可与来源见包内文件及仓库说明。' });
     const requirements = `<section aria-labelledby="requirements"><h2 id="requirements">原题要求（中文整理）</h2><p>以下为原题内容的中文导读；细节与表述以原题截图为准。</p><ol>${a.requirements.map(s => `<li>${esc(s)}</li>`).join('')}</ol></section>`;
     const original = `<section aria-labelledby="original"><h2 id="original">原题截图</h2>${await image(a, `brief/${a.id}.png`, `Assignment ${a.number} 原题截图，包含课程布置的任务、截止时间与评分要求`, '原始作业题面；点击图片可单独查看', 'assignment-brief')}</section>`;
-    const files = a.completed ? `<section aria-labelledby="downloads"><h2 id="downloads">报告与文件</h2><p><a href="https://github.com/${repository}/tree/main/assignments/${a.id}">在仓库查看完整作业目录</a>；也可克隆或下载整个仓库以保留文件结构。</p><ul class="assignment-downloads">${downloads.map(d => `<li><a href="${fileURL(a, d.path)}" download><strong>${esc(d.label)}</strong><span>${esc(d.format)} <span aria-hidden="true">↓</span></span></a><p>${esc(d.note)}</p></li>`).join('')}</ul></section>` : '';
+    const files = a.completed ? `<section aria-labelledby="downloads"><h2 id="downloads">报告与文件</h2><p><a href="https://github.com/${repository}/tree/main/Assignment/${String(a.number).padStart(2,"0")}">在仓库查看完整作业目录</a>；也可克隆或下载整个仓库以保留文件结构。</p><ul class="assignment-downloads">${downloads.map(d => `<li><a href="${fileURL(a, d.path)}" download><strong>${esc(d.label)}</strong><span>${esc(d.format)} <span aria-hidden="true">↓</span></span></a><p>${esc(d.note)}</p></li>`).join('')}</ul></section>` : '';
     const figures = a.number === 2 ? `<section aria-labelledby="figures"><h2 id="figures">个人报告图表</h2><p>三张图直接来自归档实验，两个预测曲面使用一致的坐标轴、色彩范围与视角。</p>${await image(a, 'figures/training_samples.png', '目标函数 z = sin(x + y) 的 100 个真实训练样本三维散点图', '100 个真实训练样本')}${await image(a, 'figures/svr_surface.png', 'epsilon-SVR 预测曲面以及真实训练样本与训练点预测结果', 'ε-SVR：黑色圆圈为真实样本，红色加号为训练点预测')}${await image(a, 'figures/lssvm_surface.png', 'LS-SVM 预测曲面，使用与 SVR 一致的坐标轴、色彩范围与视角', 'LS-SVM：与 ε-SVR 相同的展示尺度')}</section>` : '';
     const related = `<section aria-labelledby="related"><h2 id="related">对应学习章节</h2><ul>${a.related.map(r => `<li><a href="${url(`weeks/${r.week}/`)}#${esc(r.anchor)}">第 ${r.week} 周 · ${esc(r.label)}</a></li>`).join('')}</ul></section>`;
     const content = await read(`source/assignments/${a.id}.html`);

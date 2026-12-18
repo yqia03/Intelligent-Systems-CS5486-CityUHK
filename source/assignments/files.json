@@ -1,0 +1,482 @@
+[
+  {
+    "source": "Assignment/01/assignment-01-brief.png",
+    "download": "assignment-1/brief/assignment-1.png",
+    "sha256": "7911ec169db45d3ec0c9131ad0e06f7ba0b85b2c38210fe9ae578dcd05cb3581"
+  },
+  {
+    "source": "Assignment/01/solution/assignment-1-report.pdf",
+    "download": "assignment-1/solution/assignment-1-report.pdf",
+    "sha256": "86b8a9b9f2be8d0dc3d60299150d0df0127742fe4e7c6b99b3f22e63a072104a"
+  },
+  {
+    "source": "Assignment/02/assignment-02-brief.png",
+    "download": "assignment-2/brief/assignment-2.png",
+    "sha256": "d444ec93582ef45cfe2c8e512fc7c731e6170e6d186fe4453c207d0b81f7fbf2"
+  },
+  {
+    "source": "Assignment/02/code/run_assignment2.m",
+    "download": "assignment-2/code/run_assignment2.m",
+    "sha256": "daba2b72351a227ed009bb6fb7c06747c22496abc24aee1e8eb9be0f218bf6d8"
+  },
+  {
+    "source": "Assignment/02/data/comparison.csv",
+    "download": "assignment-2/data/comparison.csv",
+    "sha256": "416580f5c7991d11eedced07ad185465cf7a940a3b95dee1ea4b5f579393bf91"
+  },
+  {
+    "source": "Assignment/02/data/results.mat",
+    "download": "assignment-2/data/results.mat",
+    "sha256": "c32558e349a8825d5bfaee623245f96cb4cf232483e5b89eca36e9411a904207"
+  },
+  {
+    "source": "Assignment/02/data/training_samples.csv",
+    "download": "assignment-2/data/training_samples.csv",
+    "sha256": "04533cb7cf59b7af3d4adaa76c310b468e795b8e715d399e5d4e83a339502a3f"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a.zip",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a.zip",
+    "sha256": "0a8dff97a2a15172330c44e288e36769ee3503f7961a674193a1e709286671b0"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/AFEm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/AFEm.m",
+    "sha256": "7bfe2f36e56c112ed7593a4d707a4a417a5b28fa23098f280206b627b959eee1"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/MLP_kernel.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/MLP_kernel.m",
+    "sha256": "d0dc18c0953e46a0414eb13c99bdbe2e9253beed3be8a0eadb270acc2cdda17a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/RBF_kernel.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/RBF_kernel.m",
+    "sha256": "8b6bf1265732358a5333dd1ec12202ecc2c75f7a4298bab570d70e0807fe9226"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_errorbar.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_errorbar.m",
+    "sha256": "0db345f5fda8044133e1d4d7aa4bd5075f023d5064f7dac8da065a941805d58e"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_initlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_initlssvm.m",
+    "sha256": "dcb36213400e5c19c79f3c081848a2597491b91180529b3b9e4f913b0b67eacf"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_lssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_lssvm.m",
+    "sha256": "6a975809cc21706217fcc7aa93a9a9dbaf92c8b960273fc974af7851ad6aa714"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_lssvmARD.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_lssvmARD.m",
+    "sha256": "a5c4bc5e99296145cef7d7f8b33c9d3a7a5d57f1156f71f48186013f210e643a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_modoutClass.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_modoutClass.m",
+    "sha256": "fa8a9e842912b4c0168e6a59d8dc7b2009f560b4b6096ede5a651aa75092b776"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_optimize.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_optimize.m",
+    "sha256": "3bb4a742c30562156df16f57d83889afbb9db2d448651f7fbcee07a945e041ab"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_rr.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bay_rr.m",
+    "sha256": "dd390196b36ca5ea4b6ba7a47a4d95c02cf065d919e4a42d8d3ff674bcd4f9c8"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/bitreverse32.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/bitreverse32.m",
+    "sha256": "a1bf53345752682f4406f974d318bce047c11276019c681c449888f555347411"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/changelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/changelssvm.m",
+    "sha256": "827c77e69375c6ad430071ca4ddcd31ad29fc8972e79faae1d5954e8570f71e9"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/cilssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/cilssvm.m",
+    "sha256": "0a1286246fbb41b620c4f10ff668444d030901969532ea6bc33316f8a965aecc"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/code.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/code.m",
+    "sha256": "258f555ae0eba5d8eac0e8186c72e9718df37ff8037e677e29130a45120ae8d6"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_ECOC.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_ECOC.m",
+    "sha256": "0d408ec4346fd34b674ecaffec744ab31d1352378470e2c4863f95863dfe7277"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_MOC.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_MOC.m",
+    "sha256": "266063b30d4d7d374e191cd6f86ef918ae6ab9ccbe1178cb286ed789eaf4b41a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_OneVsAll.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_OneVsAll.m",
+    "sha256": "c29a592324a76d082dd7269574d61882eb8ad74db610a1a5b5a4b5c2cfbcd220"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_OneVsOne.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/code_OneVsOne.m",
+    "sha256": "3c4fa9256ed3b55886688131397bd1831df66b7216608fbe5f51b7b6cab6f49e"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/codedist_bay.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/codedist_bay.m",
+    "sha256": "bc7d46f8ec8bf7f941d6ef4d1c7ebfcbfb111962f3265493041103d62b74ea9c"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/codedist_hamming.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/codedist_hamming.m",
+    "sha256": "43ad7e8d9d54af7ad79ff9ab5251583b1afa5b7d9b3017c4d95bdef220d3f508"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/codedist_loss.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/codedist_loss.m",
+    "sha256": "ec87d566d36764def7d9f85801abaed09a1651ffdb6c88ef62b4f2924f1e10e8"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/codelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/codelssvm.m",
+    "sha256": "94270c032d4d82653fa1d7c3c664f115f997c09f93a62969fdb569b25859dccc"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/crossvalidate.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/crossvalidate.m",
+    "sha256": "79a211b3b1e08ba575c5e89093094f72b0b478b1ee1562ffc55d87a5ba80733d"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/crossvalidatelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/crossvalidatelssvm.m",
+    "sha256": "4555935b68924bdbf8571745a7bbfc9ca5ddc4982d890543c896ca31e03acc58"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/csa.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/csa.m",
+    "sha256": "abe9b91ff7179137f5c1a6ae4e74948cea02c0e5a0b152308addb37f4784d40a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/demo_fixedclass.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/demo_fixedclass.m",
+    "sha256": "e6ee4caa6d5a66268e90e0205ba7bdca4583120205d82e08ea4148e12d4c1a3e"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/demo_fixedsize.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/demo_fixedsize.m",
+    "sha256": "63e305ff807147cf84847c96c0b31cb7a1e5db0d4315cdd3c581c6c37b63c5db"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/demo_yinyang.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/demo_yinyang.m",
+    "sha256": "660411b118a4bf7bc5796632f4be0d225f501a589b109d4bed39865d25af4d11"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/democlass.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/democlass.m",
+    "sha256": "892d3cb22e048d6a1bd0c1b8abf0d4956549d61956a7bafba1b016933371ac83"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/democonfint.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/democonfint.m",
+    "sha256": "21f20cd183454f1509b069bc9a52bac2de3083d95a69043b27746233a5128a4f"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/demofun.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/demofun.m",
+    "sha256": "1deee81b2d587d8449c5b8949bed4a8da5dd52c3d99277e35b8bcd6d1e37e3df"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/demomodel.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/demomodel.m",
+    "sha256": "bffd59ff9b928d396a1fba015d8f6cc2656586cf2769ac7b5b137c5aff6ce594"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/demomulticlass.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/demomulticlass.m",
+    "sha256": "6ce0fa9a689e521453927d3219fd3a973be4102e33c94b87d799389097ff88fd"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/denoise_kpca.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/denoise_kpca.m",
+    "sha256": "db9028f68a192374e29ba75140c48391a15aa4107aff14eeaea560a241429fa1"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/eign.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/eign.m",
+    "sha256": "a9e718ea6543271188e7be6cadd23a908a1613e24636ee5cc246cbb37cc54b43"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/gcrossvalidate.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/gcrossvalidate.m",
+    "sha256": "171b04c96d18ef4a82d741e1c320a5af23882f110d0e4464dcdecbe53e0c7c5a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/gcrossvalidatelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/gcrossvalidatelssvm.m",
+    "sha256": "26702459f687b7e0a48fb40ba4bab2aa76f95c30ad5dca087745d423c8679527"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/gridsearch.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/gridsearch.m",
+    "sha256": "3ebe1b0875ee64f503544002de8fb17f764d184fac099875e18e2ed946e3bfd2"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/initlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/initlssvm.m",
+    "sha256": "3ee5b981302508dccda44669eca7dee03f756fda50a5682521b70e99ef28ee57"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/kentropy.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/kentropy.m",
+    "sha256": "47143173c02f81ad7539cd62f24adab66f890e6079d93bd11606797a33a461e9"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/kernel_matrix.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/kernel_matrix.m",
+    "sha256": "29d6f0f02800d7ed88bf05e6a897f9a94344a10ebbabd2a0e7604b7c8233f7d8"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/kernel_matrix2.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/kernel_matrix2.m",
+    "sha256": "12d4dd300300a68fc9a2cce0e3bc79e07b887e5dd6ef800c84cbbb16405310fd"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/kpca.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/kpca.m",
+    "sha256": "e99919d99544ed13f9869232f901410053d666e5a6b7f9ce1df6313bd39f1641"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/latentlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/latentlssvm.m",
+    "sha256": "fc8bbd23eef792dda398822ca415374541941081862e982b200055d8d25fcfc2"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/latticeseq_b2.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/latticeseq_b2.m",
+    "sha256": "9a43041896f2897dd2b8d0bfa1232e8b78a798b0233d62362d3716a07a1984d2"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/leaveoneout.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/leaveoneout.m",
+    "sha256": "23479dfd3c6257e7e198803d4721df26b47f36f6a9303766a61975f6a2453b6d"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/leaveoneoutlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/leaveoneoutlssvm.m",
+    "sha256": "018bd94dc61d64fa096da17d76ffa3726f3b12a19fc01d6fae3ac8c8dda55d17"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/lin_kernel.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/lin_kernel.m",
+    "sha256": "210c5297d11b51d1871542aceab4df5acb3476a2a8d6613d87fe8a5626abe373"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/linesearch.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/linesearch.m",
+    "sha256": "b4db00af84af685e209472d5c692642fb395d705099fe90b3f3f00b492de7fe6"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/linf.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/linf.m",
+    "sha256": "d8de3fecb5082c59a42fa92fcfeb4ef192a9eeb2db6bd56ca15f4ac7140f39c2"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/lssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/lssvm.m",
+    "sha256": "ee980f7e319ae088341f10eec36ce4be357139d9853c8ba7023483b014c1ea9e"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/lssvmMATLAB.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/lssvmMATLAB.m",
+    "sha256": "ff1f995eda2a7204d7a7ce432fc66134554d6c0086b14d2e549a2d35021cb652"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/mae.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/mae.m",
+    "sha256": "1a34917970458bf449e2d9575a688578f27d7b942f4691d1938def19be51e402"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/medae.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/medae.m",
+    "sha256": "b3da4b9edad65f3a8ebf907afd8556f826726a8b9fd62cb46f829db67c3d42a5"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/misclass.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/misclass.m",
+    "sha256": "88e5b1a2dff18f2122b4c29907dfcbf0b8270fa5f2094fdf5d46d006252f231a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/mse.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/mse.m",
+    "sha256": "8584f7bbb2480a0498708e38a157ded724e0de51d028ab7cfd9b46286d8f4e86"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/plotlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/plotlssvm.m",
+    "sha256": "53fc155d2ccaa39e64d06e63b7abf81896a314befbbeb60327624b0987090b6a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/poly_kernel.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/poly_kernel.m",
+    "sha256": "1fe9a19182137a98c67859f816827ab09d1671a81d5da1b6dcfd5efe5983b582"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/postlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/postlssvm.m",
+    "sha256": "f7c3984d0b103f7f08339201658ae970e9235fa12a2765b0d895492862745f60"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/predict.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/predict.m",
+    "sha256": "3de7c39cb73df5bb3f88492aa317e251b606545c47e4472ffdd4465a981bd155"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/predlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/predlssvm.m",
+    "sha256": "e8ffb1cb6b3f9652fde7535c1bb7fb42c2103d8e2a88297062d82efb55c6c0da"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/preimage_rbf.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/preimage_rbf.m",
+    "sha256": "2302972c2b6ab3a5f1fa413a48b30434ed50da9d455b387a1cb1bec627bdb369"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/prelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/prelssvm.m",
+    "sha256": "afe81153e3c48c78b6c9b32ad5eaf63852887d8f27642139f7d3b4e08bb20876"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/progress.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/progress.m",
+    "sha256": "57c4a776043b21601350678ac45cb254c0ae9d6017d50ad3a449445fd7ba6a9a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/range.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/range.m",
+    "sha256": "2c9eb86ab71f2a0a69bf60a43bd394353df14387e00c7d7a6a12c1ebd46b9f55"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/rcrossvalidate.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/rcrossvalidate.m",
+    "sha256": "23b8ed1a2cb9611e1b579457416e814c638c75d1931f98ac28feeea43eb06e16"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/rcrossvalidatelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/rcrossvalidatelssvm.m",
+    "sha256": "0ada25f8b864678d39f7db740427159ef9c1b3b7fc7385615d899e53cab0b381"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/ridgeregress.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/ridgeregress.m",
+    "sha256": "a4d56a89c38a8b234e14e235056e33a8bdc913377f74f4d3d2479491b5c1fae3"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/robustlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/robustlssvm.m",
+    "sha256": "a5ae1a72b2515d9dae4afccab7171f6bef305658943cbbac29123012a81c30d0"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/roc.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/roc.m",
+    "sha256": "d012a5c490fdba146dfe5eb1ba93fa33b05b165bb50d42e56252ed5a8604527a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/rsimplex.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/rsimplex.m",
+    "sha256": "dcbe9a72aea73a86e948cf5c16a710918ea36739f8d33a9f31e5c24396dad4fe"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/simann.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/simann.m",
+    "sha256": "0a17a77035d6ea7f10c9f1d4e6315613729e95c2a63b4f3182c19e278def278e"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/simlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/simlssvm.m",
+    "sha256": "c486ab92ffc5d613e31e162ab065ae09e1f3fcd2ce13b738d60624650ba81215"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/simplex.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/simplex.m",
+    "sha256": "6c538f33e760404baadf096e5fe91b3fa586f3841e01edd026360e327208151a"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/smootherlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/smootherlssvm.m",
+    "sha256": "3e7c0e31805f35ec08001cfc65df6c648b8833716924187cc8a6ded65133432d"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/tbform.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/tbform.m",
+    "sha256": "84e9bb7fc907cd5efec9a888dcdad448ebfc40b1d1827d6cdab207434da04cc3"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/trainlssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/trainlssvm.m",
+    "sha256": "a8059c18e33829b5ed5e0ddae87034b9f76ceb4198eed302d725612869534a11"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/trimmedmse.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/trimmedmse.m",
+    "sha256": "34021d61356d603d2baf642c5c3df76c47edce823ce3a4bb228c49e44fc561df"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/tunelssvm.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/tunelssvm.m",
+    "sha256": "1aabdfcb0ae04d2ce122191f87eb4984b3ff0be2460c9ef6824e92b4548a44f6"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/weightingscheme.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/weightingscheme.m",
+    "sha256": "1e15c50416db188dbf7f616792193a49e078b077d775cfb472ae8454159c3c9d"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/windowize.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/windowize.m",
+    "sha256": "50103629defc237aef4c2499777146877ae4d3e229754c22e39f90d283705b13"
+  },
+  {
+    "source": "Assignment/02/dependencies/LSSVMlabv1_8_R2009b_R2011a/windowizeNARX.m",
+    "download": "assignment-2/dependencies/LSSVMlabv1_8_R2009b_R2011a/windowizeNARX.m",
+    "sha256": "e428079b9557f434a4854bea62311234638caf01341f315d663405659f238a85"
+  },
+  {
+    "source": "Assignment/02/figures/lssvm_surface.png",
+    "download": "assignment-2/figures/lssvm_surface.png",
+    "sha256": "ed3fcdf4e7a149c7bea7b193c3b89ac94313475e7653bd2ea085d339db577fbb"
+  },
+  {
+    "source": "Assignment/02/figures/svr_surface.png",
+    "download": "assignment-2/figures/svr_surface.png",
+    "sha256": "5bb889324cd49b3fd39b19f8196a19115a5bc4dcbc083258cff5eccf50151c8f"
+  },
+  {
+    "source": "Assignment/02/figures/training_samples.png",
+    "download": "assignment-2/figures/training_samples.png",
+    "sha256": "ea053aa57896ba0903433c58d193751dcba95e3c3527b1334b0a10c97ece21af"
+  },
+  {
+    "source": "Assignment/02/solution/assignment-2-report.md",
+    "download": "assignment-2/solution/assignment-2-report.md",
+    "sha256": "0ae2459e1f3fa14599765fa09fa1e7fb9c081709348af23794043853e1d44179"
+  },
+  {
+    "source": "Assignment/02/solution/assignment-2-report.pdf",
+    "download": "assignment-2/solution/assignment-2-report.pdf",
+    "sha256": "e05e4810f0c7023a9d58a82ccf00e25e00087a75da7c00e936ba453752148db7"
+  },
+  {
+    "source": "Assignment/03/assignment-03-brief.png",
+    "download": "assignment-3/brief/assignment-3.png",
+    "sha256": "6142c4af92c36a508198cd6494c6342f3640330ae124d23ea1a7a21c2625f880"
+  }
+]

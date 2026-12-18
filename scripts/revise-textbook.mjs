@@ -63,7 +63,7 @@ if(duplicate)duplicate.parentNode.childNodes.splice(duplicate.parentNode.childNo
 addPalette(home);
 docs.set('index.html',home);
 const refDoc=parse(serialize(home));
-const refURL=`https://github.com/${config.repository}/tree/main/materials`;
+const refURL=`https://github.com/${config.repository}/tree/main/References`;
 const bibliography=referenceBody({refs,external,catalog,back:'index.html',
  linkFor:p=>p?'../'+encodePath(p):refURL,
  contextFor:o=>`<a href="chapters/week${o.week}.html#${esc(o.anchor)}">第 ${o.week} 周</a>`

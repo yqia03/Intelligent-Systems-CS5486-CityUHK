@@ -18,7 +18,7 @@
       "materials": "sources/",
       "refs": "sources/",
       "unit": "周",
-      "slug": "Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486",
+      "slug": "Intelligent-Systems-CS5486-CityUHK",
       "zhTopics": "核回归、支持向量机、交叉验证",
       "zhCaption": "用 MATLAB 在同一组 100 个样本上比较两种模型。五折交叉验证中，ε-SVR 和 LS-SVM 的均方误差分别为 0.037405 和 0.037464。",
       "enTopics": "Kernel regression, support vector machines, cross-validation",
@@ -121,7 +121,7 @@
           "material": "sources/#course-archive"
         }
       ],
-      "original": "@/blob/main/assignments/assignment-2/solution/assignment-2-report.md",
+      "original": "@/blob/main/Assignment/02/solution/assignment-2-report.md",
       "work": "assignments/",
       "review": "#final-cheatsheet",
       "groups": {
@@ -719,22 +719,22 @@
       ]
     },
     "cs5489": {
-      "slug": "Machine_Learning-learning-notes-and-files-CityUHK-cs5489",
+      "slug": "Machine-Learning-CS5489-CityUHK",
       "short": "机器学习",
       "shortEn": "ML"
     },
     "cs5494": {
-      "slug": "Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494",
+      "slug": "Topics-in-Generative-AI-CS5494-CityUHK",
       "short": "生成式 AI",
       "shortEn": "GenAI"
     },
     "cs5495": {
-      "slug": "Explainable_AI-learning-notes-and-files-CityUHK-cs5495",
+      "slug": "Explainable-AI-CS5495-CityUHK",
       "short": "可解释 AI",
       "shortEn": "XAI"
     },
     "cs6480": {
-      "slug": "AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes",
+      "slug": "AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK",
       "short": "多智能体",
       "shortEn": "Multiagent AI"
     }

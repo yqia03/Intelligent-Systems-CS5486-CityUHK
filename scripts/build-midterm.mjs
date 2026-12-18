@@ -4,7 +4,7 @@ import {read,json,write,all,attr,set,text,norm,article,bookHeader,headings,esc,p
 export async function buildMidterm({shell,url,manifest,references,external,searchIndex}) {
  const meta=await json('source/topics/midterm.json'),doc=parse(await read('source/topics/midterm.html')),body=article(doc);
  const examPath='materials/midterm/CS5486-midterm-questions-photo-transcription.pdf';
- await write(`dist/${examPath}`,await fs.readFile(path.join(root,examPath)));
+ await write(`dist/${examPath}`,await fs.readFile(path.join(root,'Review/Midterm/midterm-questions-photo-transcription.pdf')));
  const exam=`<section class="callout" aria-labelledby="midterm-questions">
   <h2 id="midterm-questions">期中题目 · 照片转录版</h2>
   <p>根据手写照片转录，共 4 题，涵盖模型比较、激活函数求导、RBF 网络分类 XNOR 和 LS-SVM 计算。年份与学期均待确认。</p>

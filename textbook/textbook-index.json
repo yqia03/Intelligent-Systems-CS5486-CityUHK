@@ -41,150 +41,150 @@
   ],
   "sources": [
     {
-      "path": "materials/lectures/CS5486a-2026.pdf",
+      "path": "Lecture/00/lecture-slides-187-pages.pdf",
       "sha256": "356313954fe7b8e3449c94c877ca5aa1c74ee00d482b5ffbda8878fb7be94697"
     },
     {
-      "path": "materials/lectures/Lecture_slides_full semester.pdf",
+      "path": "Lecture/00/lecture-slides-324-pages.pdf",
       "sha256": "fb01c2a5a8967520263c37c7dc0e4f8c85e552dc2908044257f5d3334fd86ec7"
     },
     {
-      "path": "materials/papers/ASSPM-Lippmann1987.pdf",
+      "path": "References/papers/asspm-lippmann1987.pdf",
       "sha256": "287a70f602123c8c1d15dfc8b9eba6a812b8282e6f46170e5e839ea8d7f279cb"
     },
     {
-      "path": "materials/papers/CS-Broomhead-Lowe1988.pdf",
+      "path": "References/papers/cs-broomhead-lowe1988.pdf",
       "sha256": "35c53de0663759607a24361b1b3a51e073cbb7688640fc78d17bd3b6dfdac4a1"
     },
     {
-      "path": "materials/lectures/CS5486-2026.pdf",
+      "path": "Lecture/00/course-outline.pdf",
       "sha256": "e4aedaf610f9e662be19f52fb31f03e648f7128f3ec949b46548af9a8755af10"
     },
     {
-      "path": "materials/papers/Nature1986.pdf",
+      "path": "References/papers/nature1986.pdf",
       "sha256": "1f7b0339d34bb6dac27d6433a7b271e161251c641d1ca67242284f0a5d6ac19e"
     },
     {
-      "path": "materials/papers/TLU.pdf",
+      "path": "References/papers/tlu.pdf",
       "sha256": "1bbf7abd15cabed62064cc8d72cd0cf1139ee4fbfc55494a1259b1dd96d7175f"
     },
     {
-      "path": "materials/tutorials/Perceptron_Adaline.pdf",
+      "path": "Tutorials/supplement/perceptron-adaline.pdf",
       "sha256": "40c4ba9f8f3df7416485941f640148995831a6db866e68eb30ec3ec11a9b9592"
     },
     {
-      "path": "materials/tutorials/Tutorial 1.pdf",
+      "path": "Tutorials/01/tutorial-01-exercises.pdf",
       "sha256": "d55223574b7b59be7f34e15a86dafa9f37e4b1c37f8e4bf63da979d08143f009"
     },
     {
-      "path": "materials/tutorials/Tutorial 2- M-P neuron.pdf",
+      "path": "Tutorials/02/tutorial-02-mp-neuron.pdf",
       "sha256": "5c90916d84b6fdb872f36312991a380a8dc41324fdf7675b94626f906e43b560"
     },
     {
-      "path": "materials/tutorials/Tutorial 7 - SVM and LS-SVM_1.pdf",
+      "path": "Tutorials/07/tutorial-07-svm-ls-svm.pdf",
       "sha256": "b3623015e119fa69d8e3a6eef30f6eca894f06b62988950469b875bbf5df9d62"
     },
     {
-      "path": "materials/papers/Adaptive Resonance Theory.pdf",
+      "path": "References/papers/adaptive-resonance-theory.pdf",
       "sha256": "253b0ddc2683c58bf355906921597acda5e640c7824f5efcaff7c9e66acc602e"
     },
     {
-      "path": "materials/papers/LS-SVM-load.pdf",
+      "path": "References/papers/ls-svm-load.pdf",
       "sha256": "b3b3ca21d2979d440c5472556bf2b1015c8fcf78e6242275b5ff71b424a76071"
     },
     {
-      "path": "materials/papers/NPL-LS_SVM.pdf",
+      "path": "References/papers/npl-ls-svm.pdf",
       "sha256": "21807ca59512bbea3789160a7ff3d1a27bc1687de0f624b27acd08bfa41cc2ba"
     },
     {
-      "path": "materials/papers/SVR-tutorial.pdf",
+      "path": "References/papers/svr-tutorial.pdf",
       "sha256": "acc07921ddf2ccb24ff354e3b4f6cfd9ceac92af29edfa9520bfa1b0d545e636"
     },
     {
-      "path": "materials/papers/SVR.pdf",
+      "path": "References/papers/svr.pdf",
       "sha256": "927bb29c0c306eba333d94378ed57c47670ddaf54c915cbed5f1308e4765ce63"
     },
     {
-      "path": "materials/papers/Bidirectional_associative_memories.pdf",
+      "path": "References/papers/bidirectional-associative-memories.pdf",
       "sha256": "3b713f0855414c4dd96612dbbf31e3c6f8a34974863072474794e6dc2ff34a38"
     },
     {
-      "path": "materials/lectures/CS5486.pdf",
+      "path": "Lecture/00/lecture-slides-365-pages.pdf",
       "sha256": "0787903eb1940759156e0f79877ccde53fe74a6c9efdd8768788d5d992bf9af6"
     },
     {
-      "path": "materials/tutorials/Tutorial 10 Fuzzy Systems.pdf",
+      "path": "Tutorials/10/tutorial-10-fuzzy-systems.pdf",
       "sha256": "a62abc631341f2bc772942b9c0304e11dcc1616b8a2a64c4352978587101a31a"
     },
     {
-      "path": "materials/tutorials/Tutorial 9 BAM.pdf",
+      "path": "Tutorials/09/tutorial-09-bam.pdf",
       "sha256": "e6866c64d292e1e4975d72905f97aaddbeeed2e7c9f1cc1065ba38ffef3e6e3e"
     },
     {
-      "path": "materials/tutorials/Tutorial11_Evolutionary_Computation.pptx",
+      "path": "Tutorials/11/tutorial-11-evolutionary-computation.pptx",
       "sha256": "c0ccc35376746e8ddc5d1e86c9cad3fdb4be30311276a32b6f686d5df1fa0c83"
     },
     {
-      "path": "materials/tutorials/Tutorial8_Hopfield_Networks.pptx",
+      "path": "Tutorials/08/tutorial-08-hopfield-networks.pptx",
       "sha256": "780408af7fd643800ba09150f193afc98a7c9a92c7290b845f5c0559f6f89dff"
     }
   ],
   "pages": [
     {
       "path": "chapters/week01.html",
-      "sha256": "a8cf8eede5b9bbf7f68d2febb81c3560e204e0dbc44286f18abb3d2e297a0414"
+      "sha256": "7900498aac1dba7b01e0363194fcdf2fafcd4abd8825e68b57680291be79f752"
     },
     {
       "path": "chapters/week02.html",
-      "sha256": "23ac7868304d346a0c1c8f8c368eaafc2dd491bb6b0274fd3ab8d2b101171509"
+      "sha256": "de5f9c094d6d43cf59622a6e59611c6678844aa032a31492b198250739d57275"
     },
     {
       "path": "chapters/week03.html",
-      "sha256": "8746972baecfc6c1e08283ad1600ca62f635feba85eed33c15ad1699ee71915c"
+      "sha256": "8ab947d72a6627c73d9a7cd67efb78e3987626fa0ec41fc71e941ccb28083a81"
     },
     {
       "path": "chapters/week04.html",
-      "sha256": "02bbe2bb32baf60fd998e142f94b4051ed6e88c505d378e3f02cf860133271c6"
+      "sha256": "a1f43d92aaa6596e9b47098753afb0ee533bbfa88d7a4a93b59da5cec3ca7050"
     },
     {
       "path": "chapters/week05.html",
-      "sha256": "24fc850b5847022450074b426d5628a6a5c7e7635c3703e9623d99ae8ae49ea8"
+      "sha256": "a53fdc8f6ec5b42e06ab7c21b5a2fdb20fb7ebdda47e51006702a7bbe8ef7261"
     },
     {
       "path": "chapters/week06.html",
-      "sha256": "07e5a517065bbc05fc48e622ab58a1d27532519bb74e4b6bb978f91a93887e4f"
+      "sha256": "a400352c9cbb90b20bfc130c6a476ca1089dab6112f8c1af276390e802b683ee"
     },
     {
       "path": "chapters/week07.html",
-      "sha256": "6564fb8b360d96d95996b52eade75f128bbb5052909b6ebb67fc3ecc13e43ef9"
+      "sha256": "ca9e51d5fe511098215ca3ef98a06a823c69333ed2f85c6be9ee797b5621ad57"
     },
     {
       "path": "chapters/week08.html",
-      "sha256": "4eafcb477ca54c3fbbf21caa813bb3dd3c6436257b182c9ed62a8544ac4c33ca"
+      "sha256": "a12b896e2cef60aee1038d748b2fb3f43b90217b4e22ada5d291d0c4919ecace"
     },
     {
       "path": "chapters/week09.html",
-      "sha256": "cd9e00d8a299008eee97ad583f51587c5422ae5e95751ececbd873a1818881c6"
+      "sha256": "93ac13486e22487ba75c8bdcb19c83e371feb7dea2edf2263bd44f72254af641"
     },
     {
       "path": "chapters/week10.html",
-      "sha256": "0e206034e56c441ff608c14943d3d07cab3950ad4c01e6bd405abc6ec9c16f0b"
+      "sha256": "9fa08fe0cd9ab96470c88a2645cc77be48c53bfcac0babcd26bc76d0e94db48c"
     },
     {
       "path": "chapters/week11.html",
-      "sha256": "7cfb0a13ffb8be39a421730a648caac842a59e09084afdf3c40d4ff480a66854"
+      "sha256": "afeb4a5d9761786e53beb00df0e38223184f18e44fe8777d42743090ec5caffe"
     },
     {
       "path": "chapters/week12.html",
-      "sha256": "1e057a5864df1720613e333daf1af1c7d92bd1ee2139574be610727ba1b750e7"
+      "sha256": "1c351aee7154b7c56e8cadda7f35c0fd6aad394021f2b3ff3ad87c81e1888f28"
     },
     {
       "path": "index.html",
-      "sha256": "a0383bfeccf2a24f053378c7c8e769ef54c1e3adbef4068122be3a966a42aed3"
+      "sha256": "992e2c1d5462d6374d21a828e899a7641f813cb89f0f27b93deace772079958c"
     },
     {
       "path": "references.html",
-      "sha256": "7152da7b18fe727e5a70301f22282011327ed7ea9662eade41c33d103d71e41c"
+      "sha256": "f9917091fe8fad05b28d6c2b05c8384c61bc58c5dc1b0c1536f833ac532dc17f"
     }
   ],
   "sections": [

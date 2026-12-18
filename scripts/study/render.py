@@ -5,7 +5,7 @@ import re
 import sys
 from figures import figure
 from resources import picker
-from ui import Page, COURSES, GIT, ORIGIN, canonical, icon
+from ui import Page, COURSES, canonical, icon
 
 LABELS={'work':'作业、项目与实操','materials':'课程资料','review':'复习与速查'}
 START='<!--study:content-->'
@@ -280,46 +280,6 @@ def render(key,route,title,body='',base='',desc='',styles='',extra='',toc='',tot
         main,toc=document(page,body,toc,tasks)
     reading=bool(page.lesson or page.module=='review')
     return page.start(title,desc or c['intro'],styles,extra,reading)+main+page.end(toc)
-
-
-def hub(language):
-    en=language=='en'
-    page=Page('hub','',language)
-    title='AI coursework' if en else '人工智能课程作品'
-    intro=('Five courses, five examples of how I study AI. Explore the code, check the evidence and read the course notes in Chinese.' if en else
-           '从回归模型的误差到智能体关注的像素，沿着五个具体问题，查看我的课程实验、独立练习、论文讲解与团队研究。')
-    if len(COURSES)!=5 or not all(c.get('feature') for c in COURSES.values()):
-        intro='Explore my coursework, projects and study notes in Chinese.' if en else '浏览课程笔记、实操练习与项目资料。'
-    uni='City University of Hong Kong' if en else '香港城市大学'
-    head=page.start(title+' · CityUHK MScAI · UWay',intro,extra='<link rel="alternate" hreflang="en" href="index.html"><link rel="alternate" hreflang="zh" href="zh.html">')
-    name='Coursework & notes' if en else '课程与成果'
-    source='Repository' if en else '课程仓库'
-    enter='Course notes' if en else '进入课程'
-    rows=''
-    for key,c in COURSES.items():
-        base=ORIGIN+c['slug']+'/'
-        repo=GIT+c['slug']
-        plot=work=tour=''
-        if c.get('feature'):
-            path=c.get('original') or c['target']
-            target=repo+path[1:] if path.startswith('@') else path if path.startswith('https://') else base+path
-            label=c['kindEn' if en else 'kind']
-            nameplate=esc(c['featureEn' if en else 'feature'])
-            if c.get('story'):
-                detail='Interactive walkthrough in Chinese' if en else '分步图解'
-                tour=f'<a class="portfolio-tour" href="{base}visual/index.html" aria-label="{detail} · {nameplate}">{icon("play")} {"Walkthrough" if en else "分步图解"}</a>'
-                plot=f'<a class="portfolio-plot" href="{base}visual/index.html" tabindex="-1" aria-label="{detail} · {nameplate}">{figure(key,c,language=language)}</a>'
-            work=f'<div class="portfolio-work"><span class="kicker">{label}</span><h4><a href="{target}">{nameplate} {icon("out")}</a></h4><p>{c[language+"Caption"]}</p></div>'
-        rows+=f'''<article id="{key}" class="portfolio-row">
-<div class="portfolio-title"><div class="kicker">{key.upper()}</div><h3><a href="{base}">{c[language]}</a></h3><p>{c[language+'Topics']}</p>{tour}</div>
-{plot}
-{work}
-<div class="portfolio-actions"><a class="secondary" href="{base}" data-open="{key}">{enter} {icon('arrow')}</a><a href="{repo}">{source} {icon('out')}</a></div></article>'''
-    return head+f'''<main class="wrap portfolio" tabindex="-1" id="site-main">
-<section class="overview-intro"><div><p class="kicker">{uni}　/　MScAI</p><h1>{title}</h1>
-<p>{intro}</p></div><img src="surface.svg" alt="" width="420" height="240"></section>
-<section id="courses"><div class="section-head"><h2>{name}</h2><div class="jump">{''.join(f'<a href="#{k}">{v["shortEn" if en else "short"]}</a>' for k,v in COURSES.items())}</div></div>
-{rows}</section></main>'''+page.end()
 
 
 if __name__=='__main__':

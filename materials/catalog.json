@@ -3,37 +3,43 @@
   "description": "Categorized original course materials. Original PDF and PowerPoint bytes are preserved. Publication copies may have portable links or privacy-clean paths; source_sha256 identifies the original input bytes.",
   "files": [
     {
-      "path": "materials/final/CS5486_Final_Integrated_Cheatsheet_A4.pdf",
+      "path": "Review/Final/final-cheatsheet-a4.pdf",
       "source_relative_path": "CS5486_Final_Integrated_Cheatsheet_A4.pdf",
       "bytes": 357073,
       "sha256": "c55ecaa4edb0f47302bdaaccb237c49442904532c55318a7d359cf32d4c9f5f1",
       "source_sha256": "c55ecaa4edb0f47302bdaaccb237c49442904532c55318a7d359cf32d4c9f5f1",
       "sanitized": false,
       "modified": false,
-      "purpose": "Final integrated cheatsheet (A4 PDF)"
+      "purpose": "Final integrated cheatsheet (A4 PDF)",
+      "download": "materials/final/CS5486_Final_Integrated_Cheatsheet_A4.pdf",
+      "archive_path": "materials/final/CS5486_Final_Integrated_Cheatsheet_A4.pdf"
     },
     {
-      "path": "materials/final/CS5486_Final_Three_Model_Groups_Cheatsheet_A4.pdf",
+      "path": "Review/Final/final-cheatsheet-three-models-a4.pdf",
       "source_relative_path": "CS5486_Final_Three_Model_Groups_Cheatsheet_A4.pdf",
       "bytes": 153707,
       "sha256": "cc5eb13c611e3bf0bb44d83788639089936796ae3c59e6b3852d89518f41217a",
       "source_sha256": "cc5eb13c611e3bf0bb44d83788639089936796ae3c59e6b3852d89518f41217a",
       "sanitized": false,
       "modified": false,
-      "purpose": "Final cheatsheet covering three model groups (A4 PDF)"
+      "purpose": "Final cheatsheet covering three model groups (A4 PDF)",
+      "download": "materials/final/CS5486_Final_Three_Model_Groups_Cheatsheet_A4.pdf",
+      "archive_path": "materials/final/CS5486_Final_Three_Model_Groups_Cheatsheet_A4.pdf"
     },
     {
-      "path": "materials/final/CS5486_Cheatsheet_Color_Minimal_Margins_LaTeX.zip",
+      "path": "Review/Final/final-cheatsheet-latex.zip",
       "source_relative_path": "CS5486_Cheatsheet_Color_Minimal_Margins_LaTeX.zip",
       "bytes": 26380,
       "sha256": "452bbbc1cf9886122adb6dbda4d02542569cda0b7f3ccc66b41c25de7ee5ea32",
       "source_sha256": "452bbbc1cf9886122adb6dbda4d02542569cda0b7f3ccc66b41c25de7ee5ea32",
       "sanitized": false,
       "modified": false,
-      "purpose": "Final cheatsheet LaTeX source package"
+      "purpose": "Final cheatsheet LaTeX source package",
+      "download": "materials/final/CS5486_Cheatsheet_Color_Minimal_Margins_LaTeX.zip",
+      "archive_path": "materials/final/CS5486_Cheatsheet_Color_Minimal_Margins_LaTeX.zip"
     },
     {
-      "path": "materials/lectures/CS5486-2026.pdf",
+      "path": "Lecture/00/course-outline.pdf",
       "source_relative_path": "course_files_export/CS5486-2026.pdf",
       "bytes": 154006,
       "sha256": "e4aedaf610f9e662be19f52fb31f03e648f7128f3ec949b46548af9a8755af10",
@@ -41,10 +47,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course slides and course overview",
-      "export_relative_path": "CS5486-2026.pdf"
+      "export_relative_path": "CS5486-2026.pdf",
+      "archive_path": "materials/lectures/CS5486-2026.pdf"
     },
     {
-      "path": "materials/lectures/CS5486.pdf",
+      "path": "Lecture/00/lecture-slides-365-pages.pdf",
       "source_relative_path": "course_files_export 2/CS5486.pdf",
       "bytes": 9571414,
       "sha256": "0787903eb1940759156e0f79877ccde53fe74a6c9efdd8768788d5d992bf9af6",
@@ -52,330 +59,363 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Full course slide deck, December 2026 export",
-      "export_relative_path": "CS5486.pdf"
+      "export_relative_path": "CS5486.pdf",
+      "archive_path": "materials/lectures/CS5486.pdf"
     },
     {
-      "path": "materials/lectures/CS5486a-2026.pdf",
+      "path": "Lecture/00/lecture-slides-187-pages.pdf",
       "source_relative_path": "CS5486a-2026.pdf",
       "bytes": 5285583,
       "sha256": "356313954fe7b8e3449c94c877ca5aa1c74ee00d482b5ffbda8878fb7be94697",
       "source_sha256": "356313954fe7b8e3449c94c877ca5aa1c74ee00d482b5ffbda8878fb7be94697",
       "sanitized": false,
       "modified": false,
-      "purpose": "Original course slides and course overview"
+      "purpose": "Original course slides and course overview",
+      "archive_path": "materials/lectures/CS5486a-2026.pdf"
     },
     {
-      "path": "materials/lectures/Lecture_slides_full semester.pdf",
+      "path": "Lecture/00/lecture-slides-324-pages.pdf",
       "source_relative_path": "Lecture_slides_full semester.pdf",
       "bytes": 8971568,
       "sha256": "fb01c2a5a8967520263c37c7dc0e4f8c85e552dc2908044257f5d3334fd86ec7",
       "source_sha256": "fb01c2a5a8967520263c37c7dc0e4f8c85e552dc2908044257f5d3334fd86ec7",
       "sanitized": false,
       "modified": false,
-      "purpose": "Original course slides and course overview"
+      "purpose": "Original course slides and course overview",
+      "archive_path": "materials/lectures/Lecture_slides_full semester.pdf"
     },
     {
-      "path": "materials/midterm/CS5486-midterm-questions-photo-transcription.pdf",
+      "path": "Review/Midterm/midterm-questions-photo-transcription.pdf",
       "source_relative_path": "output/pdf/ML-exam-questions-source-unverified.pdf",
       "bytes": 173909,
       "sha256": "ab26c3c5a5d82f77944ffc8116af2f15b768b0808bca4a672ca8a9f5bb5d67f6",
       "source_sha256": "82be3b6ab9a5c088aaca813de0381a2db7e839ef40d6a61300b16aa153244c9f",
       "sanitized": false,
       "modified": true,
-      "purpose": "Four midterm questions transcribed from handwritten photos. Course header and PDF title corrected to CS5486 Intelligent Systems. Exam year and semester unverified."
+      "purpose": "Four midterm questions transcribed from handwritten photos. Course header and PDF title corrected to CS5486 Intelligent Systems. Exam year and semester unverified.",
+      "archive_path": "materials/midterm/CS5486-midterm-questions-photo-transcription.pdf"
     },
     {
-      "path": "materials/midterm/CS5486-期中Cheatsheet-双面五栏.pdf",
+      "path": "Review/Midterm/CS5486-期中Cheatsheet-双面五栏.pdf",
       "source_relative_path": "作业归档/期中考试资料/CS5486-期中Cheatsheet-双面五栏.pdf",
       "bytes": 278712,
       "sha256": "6a26d0b216c238bc186e319d3c12f7ae0edb1accbb246548023da345e4922fe2",
       "source_sha256": "6a26d0b216c238bc186e319d3c12f7ae0edb1accbb246548023da345e4922fe2",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/CS5486-期中Cheatsheet-双面五栏.pdf"
     },
     {
-      "path": "materials/midterm/CS5486-期中Cheatsheet-配套例题与解析.pdf",
+      "path": "Review/Midterm/CS5486-期中Cheatsheet-配套例题与解析.pdf",
       "source_relative_path": "作业归档/期中考试资料/CS5486-期中Cheatsheet-配套例题与解析.pdf",
       "bytes": 764397,
       "sha256": "54bd30d74aa6be35167ae90b460654aa279191e580f05af4e3f90e2689eda5f1",
       "source_sha256": "54bd30d74aa6be35167ae90b460654aa279191e580f05af4e3f90e2689eda5f1",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/CS5486-期中Cheatsheet-配套例题与解析.pdf"
     },
     {
-      "path": "materials/midterm/CS5486-期中考试资料-LaTeX项目.zip",
+      "path": "Review/Midterm/CS5486-期中考试资料-LaTeX项目.zip",
       "source_relative_path": "作业归档/期中考试资料/CS5486-期中考试资料-LaTeX项目.zip",
       "bytes": 1184168,
       "sha256": "4e791414878d956047a4b79deafe499a44cdfe2174909334d957e07d809fe041",
       "source_sha256": "2e6939a6b513d49e660078aac114312347f280f19f26bde3e216ee52807495ee",
       "sanitized": true,
       "modified": true,
-      "purpose": "Portable complete LaTeX project package, including publication-clean validation evidence"
+      "purpose": "Portable complete LaTeX project package, including publication-clean validation evidence",
+      "archive_path": "materials/midterm/CS5486-期中考试资料-LaTeX项目.zip"
     },
     {
-      "path": "materials/midterm/README-构建与打印.md",
+      "path": "Review/Midterm/README-构建与打印.md",
       "source_relative_path": "作业归档/期中考试资料/README-构建与打印.md",
       "bytes": 5441,
       "sha256": "3f779a35e42585c68df4515aebfa2efc6f1c67c1158c0879080841880893bf17",
       "source_sha256": "3f779a35e42585c68df4515aebfa2efc6f1c67c1158c0879080841880893bf17",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/README-构建与打印.md"
     },
     {
-      "path": "materials/midterm/build.sh",
+      "path": "Review/Midterm/build.sh",
       "source_relative_path": "作业归档/期中考试资料/build.sh",
       "bytes": 1184,
       "sha256": "cbb7013f02b5b36167e71ec5bfd64e9ae641d790e8a492b6b7dbd726d4c3777b",
       "source_sha256": "cbb7013f02b5b36167e71ec5bfd64e9ae641d790e8a492b6b7dbd726d4c3777b",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/build.sh"
     },
     {
-      "path": "materials/midterm/cheatsheet/back.tex",
+      "path": "Review/Midterm/cheatsheet/back.tex",
       "source_relative_path": "作业归档/期中考试资料/cheatsheet/back.tex",
       "bytes": 16438,
       "sha256": "49eb323d30caf5815d61f51e2880c5baaa38fcd38a7a24073ce8c2c1e7904125",
       "source_sha256": "49eb323d30caf5815d61f51e2880c5baaa38fcd38a7a24073ce8c2c1e7904125",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/cheatsheet/back.tex"
     },
     {
-      "path": "materials/midterm/cheatsheet/front.tex",
+      "path": "Review/Midterm/cheatsheet/front.tex",
       "source_relative_path": "作业归档/期中考试资料/cheatsheet/front.tex",
       "bytes": 17374,
       "sha256": "c55163d311ecbd28de6c18d3ba037c423bf53244a42fd8d5e3ca21ea259e55dc",
       "source_sha256": "c55163d311ecbd28de6c18d3ba037c423bf53244a42fd8d5e3ca21ea259e55dc",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/cheatsheet/front.tex"
     },
     {
-      "path": "materials/midterm/cheatsheet/main.tex",
+      "path": "Review/Midterm/cheatsheet/main.tex",
       "source_relative_path": "作业归档/期中考试资料/cheatsheet/main.tex",
       "bytes": 107,
       "sha256": "7a52cf4d810124ca1bf1611a4f842abda7ff0902ac2c04ba22abee4322951211",
       "source_sha256": "7a52cf4d810124ca1bf1611a4f842abda7ff0902ac2c04ba22abee4322951211",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/cheatsheet/main.tex"
     },
     {
-      "path": "materials/midterm/cheatsheet/preamble.tex",
+      "path": "Review/Midterm/cheatsheet/preamble.tex",
       "source_relative_path": "作业归档/期中考试资料/cheatsheet/preamble.tex",
       "bytes": 1798,
       "sha256": "7f1b61114f5efbdd44e29172eb3c8f3edc6e2f9a7ae7dead25b02e8775e53a04",
       "source_sha256": "7f1b61114f5efbdd44e29172eb3c8f3edc6e2f9a7ae7dead25b02e8775e53a04",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/cheatsheet/preamble.tex"
     },
     {
-      "path": "materials/midterm/common.tex",
+      "path": "Review/Midterm/common.tex",
       "source_relative_path": "作业归档/期中考试资料/common.tex",
       "bytes": 560,
       "sha256": "690550a0dfb95274fddb51bf93ad138c90e5d46053b966e0d336f820b8e379da",
       "source_sha256": "690550a0dfb95274fddb51bf93ad138c90e5d46053b966e0d336f820b8e379da",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/common.tex"
     },
     {
-      "path": "materials/midterm/practice/main.tex",
+      "path": "Review/Midterm/practice/main.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/main.tex",
       "bytes": 2606,
       "sha256": "23ff768f11c0e4dc6ab3831d61492f532c4f1a229afc718d6f2ea6eee99ebf0e",
       "source_sha256": "23ff768f11c0e4dc6ab3831d61492f532c4f1a229afc718d6f2ea6eee99ebf0e",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/main.tex"
     },
     {
-      "path": "materials/midterm/practice/preamble.tex",
+      "path": "Review/Midterm/practice/preamble.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/preamble.tex",
       "bytes": 1319,
       "sha256": "df32839c9fd7313f3846c60a1779e02be18da90aada5490ce8bbfc2f01496450",
       "source_sha256": "df32839c9fd7313f3846c60a1779e02be18da90aada5490ce8bbfc2f01496450",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/preamble.tex"
     },
     {
-      "path": "materials/midterm/practice/sections/01-foundations.tex",
+      "path": "Review/Midterm/practice/sections/01-foundations.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/sections/01-foundations.tex",
       "bytes": 37452,
       "sha256": "87fc5829bb2d31c304ad8005b947cbf12d2d64b2ad6c206c0026f741686bd769",
       "source_sha256": "87fc5829bb2d31c304ad8005b947cbf12d2d64b2ad6c206c0026f741686bd769",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/sections/01-foundations.tex"
     },
     {
-      "path": "materials/midterm/practice/sections/02-neural.tex",
+      "path": "Review/Midterm/practice/sections/02-neural.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/sections/02-neural.tex",
       "bytes": 50630,
       "sha256": "e70843817bdcabfc755458d6a0ec4d48adfffcef7f34a3cb927b1fdf17175742",
       "source_sha256": "e70843817bdcabfc755458d6a0ec4d48adfffcef7f34a3cb927b1fdf17175742",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/sections/02-neural.tex"
     },
     {
-      "path": "materials/midterm/practice/sections/03-svm.tex",
+      "path": "Review/Midterm/practice/sections/03-svm.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/sections/03-svm.tex",
       "bytes": 33389,
       "sha256": "81aeb19693fc6a833f20334550002400d1721736866b3060cc799eceb5b936b7",
       "source_sha256": "81aeb19693fc6a833f20334550002400d1721736866b3060cc799eceb5b936b7",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/sections/03-svm.tex"
     },
     {
-      "path": "materials/midterm/practice/sections/04-lssvm.tex",
+      "path": "Review/Midterm/practice/sections/04-lssvm.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/sections/04-lssvm.tex",
       "bytes": 14335,
       "sha256": "8def1225049b5644cdb2601f26ae519dc5a3b128af51cf70eccf0f0ca9556334",
       "source_sha256": "8def1225049b5644cdb2601f26ae519dc5a3b128af51cf70eccf0f0ca9556334",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/sections/04-lssvm.tex"
     },
     {
-      "path": "materials/midterm/practice/sections/05-mixed.tex",
+      "path": "Review/Midterm/practice/sections/05-mixed.tex",
       "source_relative_path": "作业归档/期中考试资料/practice/sections/05-mixed.tex",
       "bytes": 11815,
       "sha256": "d161d09e7219111275cad6f73c7dbc00b65cfec10ff3bffd26f5cb719862b9ed",
       "source_sha256": "d161d09e7219111275cad6f73c7dbc00b65cfec10ff3bffd26f5cb719862b9ed",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/practice/sections/05-mixed.tex"
     },
     {
-      "path": "materials/midterm/validation/audit_outputs.py",
+      "path": "Review/Midterm/validation/audit_outputs.py",
       "source_relative_path": "作业归档/期中考试资料/validation/audit_outputs.py",
       "bytes": 5050,
       "sha256": "246e75db0c168ee87efa67efd5160d4350ff084f293f76b756d0166c5b3c074f",
       "source_sha256": "246e75db0c168ee87efa67efd5160d4350ff084f293f76b756d0166c5b3c074f",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/audit_outputs.py"
     },
     {
-      "path": "materials/midterm/validation/calculation-results.json",
+      "path": "Review/Midterm/validation/calculation-results.json",
       "source_relative_path": "作业归档/期中考试资料/validation/calculation-results.json",
       "bytes": 28400,
       "sha256": "55fe67a011a004fb3cc3b2842c2d6b0a63a071f0aacfc9c9b8d8c3eb17d304e2",
       "source_sha256": "55fe67a011a004fb3cc3b2842c2d6b0a63a071f0aacfc9c9b8d8c3eb17d304e2",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/calculation-results.json"
     },
     {
-      "path": "materials/midterm/validation/cheatsheet-compile-summary.txt",
+      "path": "Review/Midterm/validation/cheatsheet-compile-summary.txt",
       "source_relative_path": "作业归档/期中考试资料/validation/cheatsheet-compile-summary.txt",
       "bytes": 534,
       "sha256": "7022ad0226c94b756d6abca1f67648e6fe38f5a7f031c681638ca204d284384c",
       "source_sha256": "7022ad0226c94b756d6abca1f67648e6fe38f5a7f031c681638ca204d284384c",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/cheatsheet-compile-summary.txt"
     },
     {
-      "path": "materials/midterm/validation/cheatsheet-rebuild.json",
+      "path": "Review/Midterm/validation/cheatsheet-rebuild.json",
       "source_relative_path": "作业归档/期中考试资料/validation/cheatsheet-rebuild.json",
       "bytes": 323,
       "sha256": "b5e77318eaea912bd8efadfb377a4680d95ef369051ddb1d774ccc2b54ef4f91",
       "source_sha256": "b5e77318eaea912bd8efadfb377a4680d95ef369051ddb1d774ccc2b54ef4f91",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/cheatsheet-rebuild.json"
     },
     {
-      "path": "materials/midterm/validation/coverage.json",
+      "path": "Review/Midterm/validation/coverage.json",
       "source_relative_path": "作业归档/期中考试资料/validation/coverage.json",
       "bytes": 48264,
       "sha256": "568f1a5f04600311470cbf9bfa36b6f0db0d8629da8341fc0173a29fb2e83dee",
       "source_sha256": "568f1a5f04600311470cbf9bfa36b6f0db0d8629da8341fc0173a29fb2e83dee",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/coverage.json"
     },
     {
-      "path": "materials/midterm/validation/language-revision.json",
+      "path": "Review/Midterm/validation/language-revision.json",
       "source_relative_path": "作业归档/期中考试资料/validation/language-revision.json",
       "bytes": 445,
       "sha256": "a40bed591ed2c05c3a7859c27ce8062c56d3b711bb1496f6725af27de25f679d",
       "source_sha256": "a40bed591ed2c05c3a7859c27ce8062c56d3b711bb1496f6725af27de25f679d",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/language-revision.json"
     },
     {
-      "path": "materials/midterm/validation/pdf-audit.json",
+      "path": "Review/Midterm/validation/pdf-audit.json",
       "source_relative_path": "作业归档/期中考试资料/validation/pdf-audit.json",
       "bytes": 5626,
       "sha256": "5a73f410cea3a95ef187b3fc036d5064d9b897d922496fc266b5cb18bb5cb3d3",
       "source_sha256": "5a73f410cea3a95ef187b3fc036d5064d9b897d922496fc266b5cb18bb5cb3d3",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/pdf-audit.json"
     },
     {
-      "path": "materials/midterm/validation/practice-compile-summary.txt",
+      "path": "Review/Midterm/validation/practice-compile-summary.txt",
       "source_relative_path": "作业归档/期中考试资料/validation/practice-compile-summary.txt",
       "bytes": 832,
       "sha256": "d22bb38417d5df03e87fb8b577d54c89374e15f9bbe3b939e114cf96adb4691e",
       "source_sha256": "e437f8a88c3d3496195b75c3ab564ad68087b76b14df25a4a916a05c2112da3f",
       "sanitized": true,
       "modified": true,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/practice-compile-summary.txt"
     },
     {
-      "path": "materials/midterm/validation/sha256.json",
+      "path": "Review/Midterm/validation/sha256.json",
       "source_relative_path": "作业归档/期中考试资料/validation/sha256.json",
       "bytes": 2757,
       "sha256": "2918ec1d036ec83546a7c0ce2afbaaaf896071e272f07ac10558af4632c72e18",
       "source_sha256": "18d20a6bb0c60c2ba48ab6b1ef8ac26b5079d32d73cc158d6a09bdbe7fae89b7",
       "sanitized": true,
       "modified": true,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/sha256.json"
     },
     {
-      "path": "materials/midterm/validation/verify_calculations.py",
+      "path": "Review/Midterm/validation/verify_calculations.py",
       "source_relative_path": "作业归档/期中考试资料/validation/verify_calculations.py",
       "bytes": 28461,
       "sha256": "1866a5ffa71e800abb4e974ab6a60dda946cdee228cdc89c211d4c22d6b92e28",
       "source_sha256": "1866a5ffa71e800abb4e974ab6a60dda946cdee228cdc89c211d4c22d6b92e28",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/verify_calculations.py"
     },
     {
-      "path": "materials/midterm/validation/visual-review.json",
+      "path": "Review/Midterm/validation/visual-review.json",
       "source_relative_path": "作业归档/期中考试资料/validation/visual-review.json",
       "bytes": 2041,
       "sha256": "221c1a035fc7020f370d3f157769f26b89daaccc688b5dd9bd8c8cb4da671359",
       "source_sha256": "aba0c398bbf720798bdcd4c538b8c54e7b69ce65878b6ced51216260cb47c81b",
       "sanitized": true,
       "modified": true,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/validation/visual-review.json"
     },
     {
-      "path": "materials/midterm/内容覆盖与验证说明.md",
+      "path": "Review/Midterm/内容覆盖与验证说明.md",
       "source_relative_path": "作业归档/期中考试资料/内容覆盖与验证说明.md",
       "bytes": 44545,
       "sha256": "d0dd4b577d6887b6e46d2e96458b82d854052ffbc5fc30a8c1b2743d11066118",
       "source_sha256": "d0dd4b577d6887b6e46d2e96458b82d854052ffbc5fc30a8c1b2743d11066118",
       "sanitized": false,
       "modified": false,
-      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence"
+      "purpose": "Midterm revision PDFs, editable LaTeX sources, build instructions and validation evidence",
+      "archive_path": "materials/midterm/内容覆盖与验证说明.md"
     },
     {
-      "path": "materials/papers/ASSPM-Lippmann1987.pdf",
+      "path": "References/papers/asspm-lippmann1987.pdf",
       "source_relative_path": "course_files_export/ASSPM-Lippmann1987.pdf",
       "bytes": 8558910,
       "sha256": "287a70f602123c8c1d15dfc8b9eba6a812b8282e6f46170e5e839ea8d7f279cb",
@@ -383,10 +423,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original supplementary paper or technical reference",
-      "export_relative_path": "ASSPM-Lippmann1987.pdf"
+      "export_relative_path": "ASSPM-Lippmann1987.pdf",
+      "archive_path": "materials/papers/ASSPM-Lippmann1987.pdf"
     },
     {
-      "path": "materials/papers/Adaptive Resonance Theory.pdf",
+      "path": "References/papers/adaptive-resonance-theory.pdf",
       "source_relative_path": "new-study-files/Adaptive Resonance Theory.pdf",
       "bytes": 275465,
       "sha256": "253b0ddc2683c58bf355906921597acda5e640c7824f5efcaff7c9e66acc602e",
@@ -394,10 +435,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original added paper or technical reference",
-      "export_relative_path": "Tutorials/Adaptive Resonance Theory.pdf"
+      "export_relative_path": "Tutorials/Adaptive Resonance Theory.pdf",
+      "archive_path": "materials/papers/Adaptive Resonance Theory.pdf"
     },
     {
-      "path": "materials/papers/Bidirectional_associative_memories.pdf",
+      "path": "References/papers/bidirectional-associative-memories.pdf",
       "source_relative_path": "course_files_export 2/Bidirectional_associative_memories.pdf",
       "bytes": 1304129,
       "sha256": "3b713f0855414c4dd96612dbbf31e3c6f8a34974863072474794e6dc2ff34a38",
@@ -405,10 +447,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original supplementary reading",
-      "export_relative_path": "Bidirectional_associative_memories.pdf"
+      "export_relative_path": "Bidirectional_associative_memories.pdf",
+      "archive_path": "materials/papers/Bidirectional_associative_memories.pdf"
     },
     {
-      "path": "materials/papers/CS-Broomhead-Lowe1988.pdf",
+      "path": "References/papers/cs-broomhead-lowe1988.pdf",
       "source_relative_path": "course_files_export/CS-Broomhead-Lowe1988.pdf",
       "bytes": 5723182,
       "sha256": "35c53de0663759607a24361b1b3a51e073cbb7688640fc78d17bd3b6dfdac4a1",
@@ -416,10 +459,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original supplementary paper or technical reference",
-      "export_relative_path": "CS-Broomhead-Lowe1988.pdf"
+      "export_relative_path": "CS-Broomhead-Lowe1988.pdf",
+      "archive_path": "materials/papers/CS-Broomhead-Lowe1988.pdf"
     },
     {
-      "path": "materials/papers/LS-SVM-load.pdf",
+      "path": "References/papers/ls-svm-load.pdf",
       "source_relative_path": "new-study-files/LS-SVM-load.pdf",
       "bytes": 377670,
       "sha256": "b3b3ca21d2979d440c5472556bf2b1015c8fcf78e6242275b5ff71b424a76071",
@@ -427,10 +471,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original added paper or technical reference",
-      "export_relative_path": "LS-SVM-load.pdf"
+      "export_relative_path": "LS-SVM-load.pdf",
+      "archive_path": "materials/papers/LS-SVM-load.pdf"
     },
     {
-      "path": "materials/papers/NPL-LS_SVM.pdf",
+      "path": "References/papers/npl-ls-svm.pdf",
       "source_relative_path": "new-study-files/NPL-LS_SVM.pdf",
       "bytes": 97032,
       "sha256": "21807ca59512bbea3789160a7ff3d1a27bc1687de0f624b27acd08bfa41cc2ba",
@@ -438,10 +483,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original added paper or technical reference",
-      "export_relative_path": "NPL-LS_SVM.pdf"
+      "export_relative_path": "NPL-LS_SVM.pdf",
+      "archive_path": "materials/papers/NPL-LS_SVM.pdf"
     },
     {
-      "path": "materials/papers/Nature1986.pdf",
+      "path": "References/papers/nature1986.pdf",
       "source_relative_path": "course_files_export/Nature1986.pdf",
       "bytes": 1376827,
       "sha256": "1f7b0339d34bb6dac27d6433a7b271e161251c641d1ca67242284f0a5d6ac19e",
@@ -449,10 +495,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original supplementary paper or technical reference",
-      "export_relative_path": "Nature1986.pdf"
+      "export_relative_path": "Nature1986.pdf",
+      "archive_path": "materials/papers/Nature1986.pdf"
     },
     {
-      "path": "materials/papers/SVR-tutorial.pdf",
+      "path": "References/papers/svr-tutorial.pdf",
       "source_relative_path": "new-study-files/SVR-tutorial.pdf",
       "bytes": 407426,
       "sha256": "acc07921ddf2ccb24ff354e3b4f6cfd9ceac92af29edfa9520bfa1b0d545e636",
@@ -460,10 +507,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original added paper or technical reference",
-      "export_relative_path": "SVR-tutorial.pdf"
+      "export_relative_path": "SVR-tutorial.pdf",
+      "archive_path": "materials/papers/SVR-tutorial.pdf"
     },
     {
-      "path": "materials/papers/SVR.pdf",
+      "path": "References/papers/svr.pdf",
       "source_relative_path": "new-study-files/SVR.pdf",
       "bytes": 144056,
       "sha256": "927bb29c0c306eba333d94378ed57c47670ddaf54c915cbed5f1308e4765ce63",
@@ -471,10 +519,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original added paper or technical reference",
-      "export_relative_path": "SVR.pdf"
+      "export_relative_path": "SVR.pdf",
+      "archive_path": "materials/papers/SVR.pdf"
     },
     {
-      "path": "materials/papers/TLU.pdf",
+      "path": "References/papers/tlu.pdf",
       "source_relative_path": "course_files_export/TLU.pdf",
       "bytes": 470562,
       "sha256": "1bbf7abd15cabed62064cc8d72cd0cf1139ee4fbfc55494a1259b1dd96d7175f",
@@ -482,7 +531,8 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original supplementary paper or technical reference",
-      "export_relative_path": "TLU.pdf"
+      "export_relative_path": "TLU.pdf",
+      "archive_path": "materials/papers/TLU.pdf"
     },
     {
       "path": "materials/prompts/CS5486-12周教材生成提示词.txt",
@@ -637,15 +687,15 @@
     {
       "path": "materials/study-notes/CS5486-期中考试复习特别篇-至MAXNET.html",
       "source_relative_path": "学习笔记/CS5486-期中考试复习特别篇-至MAXNET.html",
-      "bytes": 571866,
-      "sha256": "d53a917af82e75f4969fce46f311242a2165ad2a3c9896a664cf7622b268c263",
+      "bytes": 572327,
+      "sha256": "b2d2b69ea8578cc33c79d78c98b8ae271ed001e9bde6ed50226ceded558d82af",
       "source_sha256": "c4cc3a3072ef258dc397bc14cba2b8d202c3131fc4cf066cef4b861a346d51a7",
       "sanitized": false,
       "modified": true,
       "purpose": "Original self-contained HTML learning notes; source links made portable"
     },
     {
-      "path": "materials/tutorials/Perceptron_Adaline.pdf",
+      "path": "Tutorials/supplement/perceptron-adaline.pdf",
       "source_relative_path": "course_files_export/Tutorials/Perceptron_Adaline.pdf",
       "bytes": 1295529,
       "sha256": "40c4ba9f8f3df7416485941f640148995831a6db866e68eb30ec3ec11a9b9592",
@@ -653,10 +703,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Perceptron_Adaline.pdf"
+      "export_relative_path": "Tutorials/Perceptron_Adaline.pdf",
+      "archive_path": "materials/tutorials/Perceptron_Adaline.pdf"
     },
     {
-      "path": "materials/tutorials/Tutorial 1.pdf",
+      "path": "Tutorials/01/tutorial-01-exercises.pdf",
       "source_relative_path": "course_files_export/Tutorials/Tutorial 1.pdf",
       "bytes": 8902595,
       "sha256": "d55223574b7b59be7f34e15a86dafa9f37e4b1c37f8e4bf63da979d08143f009",
@@ -664,10 +715,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial 1.pdf"
+      "export_relative_path": "Tutorials/Tutorial 1.pdf",
+      "archive_path": "materials/tutorials/Tutorial 1.pdf"
     },
     {
-      "path": "materials/tutorials/Tutorial 10 Fuzzy Systems.pdf",
+      "path": "Tutorials/10/tutorial-10-fuzzy-systems.pdf",
       "source_relative_path": "course_files_export 2/Tutorials/Tutorial 10 Fuzzy Systems.pdf",
       "bytes": 303474,
       "sha256": "a62abc631341f2bc772942b9c0304e11dcc1616b8a2a64c4352978587101a31a",
@@ -675,10 +727,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial 10 Fuzzy Systems.pdf"
+      "export_relative_path": "Tutorials/Tutorial 10 Fuzzy Systems.pdf",
+      "archive_path": "materials/tutorials/Tutorial 10 Fuzzy Systems.pdf"
     },
     {
-      "path": "materials/tutorials/Tutorial 2- M-P neuron.pdf",
+      "path": "Tutorials/02/tutorial-02-mp-neuron.pdf",
       "source_relative_path": "course_files_export/Tutorials/Tutorial 2- M-P neuron.pdf",
       "bytes": 1632499,
       "sha256": "5c90916d84b6fdb872f36312991a380a8dc41324fdf7675b94626f906e43b560",
@@ -686,10 +739,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial 2- M-P neuron.pdf"
+      "export_relative_path": "Tutorials/Tutorial 2- M-P neuron.pdf",
+      "archive_path": "materials/tutorials/Tutorial 2- M-P neuron.pdf"
     },
     {
-      "path": "materials/tutorials/Tutorial 7 - SVM and LS-SVM_1.pdf",
+      "path": "Tutorials/07/tutorial-07-svm-ls-svm.pdf",
       "source_relative_path": "course_files_export/Tutorials/Tutorial 7 - SVM and LS-SVM_1.pdf",
       "bytes": 1099887,
       "sha256": "b3623015e119fa69d8e3a6eef30f6eca894f06b62988950469b875bbf5df9d62",
@@ -697,10 +751,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial 7 - SVM and LS-SVM_1.pdf"
+      "export_relative_path": "Tutorials/Tutorial 7 - SVM and LS-SVM_1.pdf",
+      "archive_path": "materials/tutorials/Tutorial 7 - SVM and LS-SVM_1.pdf"
     },
     {
-      "path": "materials/tutorials/Tutorial 9 BAM.pdf",
+      "path": "Tutorials/09/tutorial-09-bam.pdf",
       "source_relative_path": "course_files_export 2/Tutorials/Tutorial 9 BAM.pdf",
       "bytes": 524218,
       "sha256": "e6866c64d292e1e4975d72905f97aaddbeeed2e7c9f1cc1065ba38ffef3e6e3e",
@@ -708,10 +763,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial 9 BAM.pdf"
+      "export_relative_path": "Tutorials/Tutorial 9 BAM.pdf",
+      "archive_path": "materials/tutorials/Tutorial 9 BAM.pdf"
     },
     {
-      "path": "materials/tutorials/Tutorial11_Evolutionary_Computation.pptx",
+      "path": "Tutorials/11/tutorial-11-evolutionary-computation.pptx",
       "source_relative_path": "course_files_export 2/Tutorials/Tutorial11_Evolutionary_Computation.pptx",
       "bytes": 302001,
       "sha256": "c0ccc35376746e8ddc5d1e86c9cad3fdb4be30311276a32b6f686d5df1fa0c83",
@@ -719,10 +775,11 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial11_Evolutionary_Computation.pptx"
+      "export_relative_path": "Tutorials/Tutorial11_Evolutionary_Computation.pptx",
+      "archive_path": "materials/tutorials/Tutorial11_Evolutionary_Computation.pptx"
     },
     {
-      "path": "materials/tutorials/Tutorial8_Hopfield_Networks.pptx",
+      "path": "Tutorials/08/tutorial-08-hopfield-networks.pptx",
       "source_relative_path": "course_files_export 2/Tutorials/Tutorial8_Hopfield_Networks.pptx",
       "bytes": 226152,
       "sha256": "780408af7fd643800ba09150f193afc98a7c9a92c7290b845f5c0559f6f89dff",
@@ -730,7 +787,8 @@
       "sanitized": false,
       "modified": false,
       "purpose": "Original course tutorial",
-      "export_relative_path": "Tutorials/Tutorial8_Hopfield_Networks.pptx"
+      "export_relative_path": "Tutorials/Tutorial8_Hopfield_Networks.pptx",
+      "archive_path": "materials/tutorials/Tutorial8_Hopfield_Networks.pptx"
     }
   ]
 }

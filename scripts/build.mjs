@@ -138,7 +138,11 @@ const totals = docs.reduce((counts, doc) => {
   }
   return counts;
 }, { weeks: docs.length, chapters: 0, answers: 0 });
-await fs.cp(path.join(root, 'materials/final'), path.join(root, 'dist/materials/final'), { recursive: true });
+for (const {path: source, download} of (await json('materials/catalog.json')).files.filter(item => item.download)) {
+  if (!/^Review\/Final\/[\w.-]+\.(pdf|zip)$/.test(source) || !/^materials\/final\/[\w.-]+\.(pdf|zip)$/.test(download))
+    throw new Error('Invalid review download path');
+  await write('dist/'+download,await fs.readFile(path.join(root,source)));
+}
 const counts = Object.fromEntries(manifest.weeks.map(w => {
   const c = w.editorial?.counts || w.baseline.counts;
   return [w.id, c.h2 + ' 章 · ' + c.details + ' 处练习与补充'];
@@ -152,11 +156,11 @@ await buildTextbook();
 const materialCatalog = await json('materials/catalog.json');
 const bibliography = referenceBody({
   refs:references, external, catalog:materialCatalog, back:base, showCourse:false,
-  linkFor:p=>p ? url(encodePath(p)) : `https://github.com/${config.repository}/tree/main/materials`,
+  linkFor:p=>p ? url(encodePath(p)) : `https://github.com/${config.repository}/tree/main/References`,
   contextFor:o=>`<a href="${url(o.week === 'midterm' ? 'midterm/' : `weeks/${o.week}/`)}#${esc(o.anchor)}">${o.week === 'midterm' ? '期中复习' : `第 ${o.week} 周`}</a>`
 });
 await write('dist/sources/index.html', await shell({ title:'References（参考资料）', route:'sources/', body:bibliography }));
-await write('dist/about/index.html', await shell({ title: '关于与许可', route: 'about/', body: `<div class="site-document"><p class="site-eyebrow">关于本站</p><h1>为理解而整理</h1><p class="site-lead">CS5486 智能系统学习手册是一份个人整理的中文学习资料，关键术语保留英文。本站不是官方课程网站。</p><h2>教材内容</h2><p>全书分十二周，按概念之间的依赖排序。另有一篇截至 MAXNET 的期中复习和课程作业。各章的参考资料收录在全书末尾。</p><h2>许可范围</h2><p>新编写的网站程序、构建脚本及界面样式采用 MIT License。教材正文、课程截图、第三方图文、引用与原教材样式不因网站代码许可而获得 MIT 授权；其权利归原权利人所有。已知来源沿用原教材标注，未明确提供再分发许可的内容不宣称已获得该许可。原始课程资料在仓库 <a href="https://github.com/${config.repository}/tree/main/materials">materials 目录</a>归档，作业题面和个人完成记录在<a href="${url('assignments/')}">课程作业</a>中查阅。</p><p>详细文件范围与说明见仓库中的 LICENSE 和 THIRD_PARTY_NOTICES.md。</p><h2>阅读位置与隐私</h2><p>主题及阅读位置仅保存于当前浏览器，不上传至服务器，也不跨设备同步。清除浏览器站点数据会重置记录。本站没有账号系统或分析追踪脚本；托管服务可能记录常规访问日志。</p><h2>更新与反馈</h2><p>教材可按周重新导入、验证和发布。发现问题时，请附周次、小节链接、问题描述与可核对依据，提交至<a href="https://github.com/${config.repository}/issues">GitHub Issues</a>。</p></div>` }));
+await write('dist/about/index.html', await shell({ title: '关于与许可', route: 'about/', body: `<div class="site-document"><p class="site-eyebrow">关于本站</p><h1>为理解而整理</h1><p class="site-lead">CS5486 智能系统学习手册是一份个人整理的中文学习资料，关键术语保留英文。本站不是官方课程网站。</p><h2>教材内容</h2><p>全书分十二周，按概念之间的依赖排序。另有一篇截至 MAXNET 的期中复习和课程作业。各章的参考资料收录在全书末尾。</p><h2>许可范围</h2><p>新编写的网站程序、构建脚本及界面样式采用 MIT License。教材正文、课程截图、第三方图文、引用与原教材样式不因网站代码许可而获得 MIT 授权；其权利归原权利人所有。已知来源沿用原教材标注，未明确提供再分发许可的内容不宣称已获得该许可。原始课程资料在仓库 <a href="https://github.com/${config.repository}/tree/main/References">materials 目录</a>归档，作业题面和个人完成记录在<a href="${url('assignments/')}">课程作业</a>中查阅。</p><p>详细文件范围与说明见仓库中的 LICENSE 和 THIRD_PARTY_NOTICES.md。</p><h2>阅读位置与隐私</h2><p>主题及阅读位置仅保存于当前浏览器，不上传至服务器，也不跨设备同步。清除浏览器站点数据会重置记录。本站没有账号系统或分析追踪脚本；托管服务可能记录常规访问日志。</p><h2>更新与反馈</h2><p>教材可按周重新导入、验证和发布。发现问题时，请附周次、小节链接、问题描述与可核对依据，提交至<a href="https://github.com/${config.repository}/issues">GitHub Issues</a>。</p></div>` }));
 await write('dist/404.html', await shell({ title: '未找到页面', route: '404.html', body: `<div class="site-document"><p class="site-eyebrow">404</p><h1>这个页面暂时找不到</h1><p>可以返回课程目录，或搜索你正在查阅的知识点。</p><a class="site-primary" href="${base}">返回课程首页 →</a></div>` }));
 await write('dist/search-index.json', JSON.stringify(searchIndex));
 await write('dist/assets/search.js', 'window.STUDY_INDEX = ' + JSON.stringify(searchIndex) + ';\n');

@@ -16,7 +16,16 @@
   const json = key => { try { return JSON.parse(read(key)); } catch { return null; } };
   const canonical = url => url.split(/[?#]/)[0].replace(/(^|\/)index\.html$/, '').replace(/\/$/, '');
   const isWeek = root.dataset.search === 'worker';
-  const legacyKey = course + ':' + base.pathname + ':' + (week === 'midterm' ? 'midterm-' : '') + 'reading:v1';
+  // Earlier builds stored progress under the project path. Read that record only
+  // as a fallback. New progress uses the course code and a relative chapter path.
+  const oldPaths = {
+    "cs5486": "/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486/",
+    "cs5489": "/Machine_Learning-learning-notes-and-files-CityUHK-cs5489/",
+    "cs5494": "/Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494/"
+  };
+  const oldKey = prefix => course + ':' + prefix + ':' + (week === 'midterm' ? 'midterm-' : '') + 'reading:v1';
+  const legacyKey = oldKey(base.pathname);
+  const earlier = () => oldPaths[course] ? json(oldKey(oldPaths[course])) : null;
   const lastKey = 'cityu:' + course.slice(2) + ':last';
   const valid = item => item && typeof item.anchor === 'string' && Number.isFinite(item.percent);
   const clamp = n => Math.max(0,Math.min(100,n));
@@ -179,6 +188,9 @@
       : en ? 'No results. Try a shorter keyword.' : '没有找到相关内容。试试英文术语或更短的关键词。';
     for (const item of data.results) {
       const dest=new URL(item.href,base);
+      if (course==='hub' && dest.hash && dest.origin===base.origin && dest.pathname===base.pathname) {
+        dest.pathname=location.pathname;
+      }
       const li=document.createElement('li'), a=document.createElement('a');
       if (scope==='local' && isWeek) dest.searchParams.set('q',input.value.trim());
       a.href=dest.href;
@@ -302,14 +314,15 @@
     const saved=json(keyPrefix+name);
     if (valid(saved)) return saved;
     if (isWeek) {
-      const old=json(legacyKey)?.weeks?.[number];
+      const old=json(legacyKey)?.weeks?.[number] ?? earlier()?.weeks?.[number];
       if (valid(old)) return old;
     }
     if (course==='cs5494') {
-      const full=base.pathname+name;
-      for (const suffix of ['', '/', '/index.html']) {
-        const y=Number(read('cs5494:progress:'+full+suffix));
-        if (Number.isFinite(y) && y>0) return {y,anchor:'',percent:0};
+      for (const prefix of [base.pathname,oldPaths[course]]) {
+        for (const suffix of ['', '/', '/index.html']) {
+          const y=Number(read('cs5494:progress:'+prefix+name+suffix));
+          if (Number.isFinite(y) && y>0) return {y,anchor:'',percent:0};
+        }
       }
     }
     return null;
@@ -318,7 +331,7 @@
     const routes=byId('study-routes');
     if (!routes) return;
     const lessons=JSON.parse(routes.textContent);
-    const legacyLast=isWeek?json(legacyKey)?.last:read(lastKey);
+    const legacyLast=isWeek?(json(legacyKey)?.last ?? earlier()?.last):read(lastKey);
     const oldPath=isWeek?lessons.find(l=>l.no===legacyLast)?.paths[0]:legacyLast;
     const last=read(keyPrefix+'last') || oldPath;
     let completed=0,total=0;

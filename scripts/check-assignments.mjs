@@ -12,7 +12,8 @@ for (const a of source) {
   assert(all(doc, n => attr(n, 'id') === 'requirements').length === 1);
   assert(all(doc, n => attr(n, 'id') === 'original').length === 1);
   assert.equal(site.assignments.find(r => r.id === a.id).completed, a.completed);
-  const brief = `assignments/${a.id}/brief/${a.id}.png`;
+  const number = String(a.number).padStart(2,'0');
+  const brief = `Assignment/${number}/assignment-${number}-brief.png`;
   assert.equal(sha(await fs.readFile(path.join(root, brief))), sha(await fs.readFile(path.join(root, 'dist/assignments/files', a.id, 'brief', `${a.id}.png`))), 'brief must be copied unchanged');
   for (const q of [`Assignment ${a.number}`, `assignment${a.number}`, `作业${a.number}`]) {
     const result = search(index, q);

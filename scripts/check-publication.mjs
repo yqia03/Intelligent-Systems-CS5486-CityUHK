@@ -12,29 +12,43 @@ async function files(directory) {
 }
 
 const catalog = await json('materials/catalog.json');
-const materialFiles = await files('materials');
+const resources = ['materials', 'Lecture', 'Tutorials', 'Review', 'References'];
+const materialFiles = (await Promise.all(resources.map(files))).flat();
 const catalogPaths = catalog.files.map(entry => entry.path);
 assert.equal(new Set(catalogPaths).size, catalogPaths.length, 'Duplicate material catalog entries');
-assert.deepEqual(materialFiles.filter(name => name !== 'materials/catalog.json').sort(), [...catalogPaths].sort(), 'Every original material must be catalogued');
+// Exclude only the known repository guides. No unlisted course material may enter the tree.
+const guides = new Set([
+  'materials/catalog.json', 'Lecture/README.md', 'Review/README.md', 'Tutorials/README.md',
+  'References/README.md', 'References/maintenance.md',
+  ...Array.from({length: 12}, (_, i) => 'Lecture/'+String(i+1).padStart(2,'0')+'/README.md'),
+]);
+assert.deepEqual(materialFiles.filter(name => !guides.has(name)).sort(), [...catalogPaths].sort(), 'Every original material must be catalogued');
 for (const entry of catalog.files) {
-  assert(entry.path.startsWith('materials/') && !entry.path.split('/').includes('..'), 'Unsafe catalog path');
+  assert(resources.some(dir => entry.path.startsWith(dir+'/')) && !entry.path.split('/').includes('..'), 'Unsafe catalog path');
   const bytes = await fs.readFile(path.join(root, entry.path));
   assert.equal(bytes.length, entry.bytes, `Material size changed: ${entry.path}`);
   assert.equal(sha(bytes), entry.sha256, `Material checksum changed: ${entry.path}`);
 }
 
-const assignmentFiles = await files('assignments');
-assert.deepEqual(assignmentFiles.filter(name => name.startsWith('assignments/assignment-3/')).sort(), [
-  'assignments/assignment-3/brief/assignment-3.png',
+const assignmentFiles = (await files('Assignment')).filter(name => name !== 'Assignment/README.md');
+const entries = await json('source/assignments/files.json');
+assert.equal(new Set(entries.map(entry => entry.download)).size, entries.length);
+assert.deepEqual([...assignmentFiles].sort(), entries.map(entry => entry.source).sort());
+for (const entry of entries) {
+  assert.equal(sha(await fs.readFile(path.join(root, entry.source))),entry.sha256);
+  assert.equal(sha(await fs.readFile(path.join(root, 'dist/assignments/files',entry.download))),entry.sha256);
+}
+assert.deepEqual(assignmentFiles.filter(name => name.startsWith('Assignment/03/')).sort(), [
+  'Assignment/03/assignment-03-brief.png',
 ], 'Assignment 3 is unfinished: publish only its original brief');
 for (const name of [
-  'assignments/assignment-1/solution/assignment-1-report.pdf',
-  'assignments/assignment-2/solution/assignment-2-report.pdf',
-  'assignments/assignment-2/solution/assignment-2-report.md',
-  'assignments/assignment-2/code/run_assignment2.m',
-  'assignments/assignment-2/data/comparison.csv',
-  'assignments/assignment-2/data/training_samples.csv',
-  'assignments/assignment-2/data/results.mat',
+  'Assignment/01/solution/assignment-1-report.pdf',
+  'Assignment/02/solution/assignment-2-report.pdf',
+  'Assignment/02/solution/assignment-2-report.md',
+  'Assignment/02/code/run_assignment2.m',
+  'Assignment/02/data/comparison.csv',
+  'Assignment/02/data/training_samples.csv',
+  'Assignment/02/data/results.mat',
 ]) assert(assignmentFiles.includes(name), `Missing publication artifact: ${name}`);
 
 for (const name of [...materialFiles, ...assignmentFiles]) {
@@ -43,6 +57,6 @@ for (const name of [...materialFiles, ...assignmentFiles]) {
   const content = await fs.readFile(path.join(root, name), 'utf8');
   assert(!/\/Users\/[^/\s]+\/|file:\/\/|\/private\/(?:tmp|var)\//i.test(content), `Personal local path in ${name}`);
   assert(!/-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----|\bgh[pousr]_[A-Za-z0-9]{30,}|\bgithub_pat_[A-Za-z0-9_]{40,}/.test(content), `Credential pattern in ${name}`);
-  if (name.startsWith('assignments/')) assert(!/\*\*(?:EID|Name|Student ID):?\*\*\s*\S/i.test(content), `Identity field in ${name}`);
+  if (name.startsWith('Assignment/')) assert(!/\*\*(?:EID|Name|Student ID):?\*\*\s*\S/i.test(content), `Identity field in ${name}`);
 }
 console.log(`Publication checks passed: ${catalog.files.length} catalogued materials, ${assignmentFiles.length} assignment files; Assignment 3 brief only.`);
